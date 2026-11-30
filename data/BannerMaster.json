@@ -125,28 +125,6 @@
   },
   {
     "type": "BannerMaster",
-    "Id": 2072,
-    "Order": 76,
-    "ImageStaticPath": "20057",
-    "StartDate": "2026-11-17T12:30:00+09:00",
-    "EndDate": "2026-12-01T04:59:59+09:00",
-    "JumpType": "Gacha",
-    "JumpTargetId": 20057,
-    "VisibleRatingFlags": [
-      "ShowNormal",
-      "ShowAdult"
-    ],
-    "VisibleDeviceFlags": [
-      "Web",
-      "SpAndroid",
-      "Client",
-      "AppStore",
-      "GooglePlay",
-      "SpIOS"
-    ]
-  },
-  {
-    "type": "BannerMaster",
     "Id": 2073,
     "Order": 75,
     "ImageStaticPath": "20058",
