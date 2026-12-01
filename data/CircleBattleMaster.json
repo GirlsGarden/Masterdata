@@ -61,5 +61,14 @@
     "DailyHostLimit": null,
     "DailyJoinLimit": null,
     "CircleBattleContributionMultiplierMasterId": null
+  },
+  {
+    "type": "CircleBattleMaster",
+    "Id": 8,
+    "EventMasterId": 5007,
+    "IntroductionEpisodeMasterId": 300401,
+    "DailyHostLimit": 1,
+    "DailyJoinLimit": 3,
+    "CircleBattleContributionMultiplierMasterId": 1
   }
 ]

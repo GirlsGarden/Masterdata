@@ -1225,6 +1225,18 @@
   },
   {
     "type": "SceneBranchSelectAffectionMaster",
+    "Id": 1623011,
+    "CharacterMasterId": 162301,
+    "AffectionLevelPoint": 10
+  },
+  {
+    "type": "SceneBranchSelectAffectionMaster",
+    "Id": 1623012,
+    "CharacterMasterId": 162301,
+    "AffectionLevelPoint": 5
+  },
+  {
+    "type": "SceneBranchSelectAffectionMaster",
     "Id": 5003011,
     "CharacterMasterId": 500301,
     "AffectionLevelPoint": 5

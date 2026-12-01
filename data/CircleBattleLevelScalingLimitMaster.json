@@ -1,0 +1,37 @@
+[
+  {
+    "type": "CircleBattleLevelScalingLimitMaster",
+    "Id": 81,
+    "CircleBattleMasterId": 8,
+    "OpenDate": "2026-12-06T12:00:00+09:00",
+    "LevelLimit": 100
+  },
+  {
+    "type": "CircleBattleLevelScalingLimitMaster",
+    "Id": 82,
+    "CircleBattleMasterId": 8,
+    "OpenDate": "2026-12-07T05:00:00+09:00",
+    "LevelLimit": 125
+  },
+  {
+    "type": "CircleBattleLevelScalingLimitMaster",
+    "Id": 83,
+    "CircleBattleMasterId": 8,
+    "OpenDate": "2026-12-08T05:00:00+09:00",
+    "LevelLimit": 150
+  },
+  {
+    "type": "CircleBattleLevelScalingLimitMaster",
+    "Id": 84,
+    "CircleBattleMasterId": 8,
+    "OpenDate": "2026-12-09T05:00:00+09:00",
+    "LevelLimit": 200
+  },
+  {
+    "type": "CircleBattleLevelScalingLimitMaster",
+    "Id": 85,
+    "CircleBattleMasterId": 8,
+    "OpenDate": "2026-12-10T05:00:00+09:00",
+    "LevelLimit": 300
+  }
+]

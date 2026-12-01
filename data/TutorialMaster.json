@@ -1204,5 +1204,41 @@
     "GradualMissionGroupMasterId": null,
     "DetailClearCondition": null,
     "EffectJson": "{\"Performances\":[{\"PerformAt\":\"GrandprixTopSpectatorV3\",\"Frames\":[{\"Text\":\"ピコピコピーン！\\nマスタぁ！最強の指揮官を決めるP-1グランプリが始まりましたよ！\",\"Character\":\"n10001\",\"VoiceAssetId\":\"0/81\"},{\"Text\":\"P-1グランプリはトーナメント形式で行われます！\\nマスタぁ！　出場者の勝敗を当てることで多くのP-1メダルがもらえるそうですよ！\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideTournamentHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"さらに、「グループ突破予想/優勝予想」した出場者が勝ち進むとP-1レアメダルが貰えちゃいますよ！\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideTournamentHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"トーナメントの進行について説明しますね！\\nトーナメントは、出場者が編成を決定する「編成準備期間」と観戦者が勝敗を当てる「BET期間」が終了したら試合が開始されますよ！\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guidePeriodTextHole\",\"Block\":1}},{\"Text\":\"トーナメント表の「VSボタン」から試合内容の確認や過去の試合結果を確認することができます！\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideVsPanelHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"交換所はこちらからも移動できるので、\\nP-1メダルとP-1レアメダルが溜まったら交換しにいきましょう！\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideExchangeButtonHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"あ、P-1メダルを先に交換で使っちゃうとBETで増やせなくなるのでご注意下さい！\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideExchangeButtonHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"出場者のアイコンからプロフィールを確認できますよ！\\n色んな情報が載っているのでBETの参考にして下さいね！\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guidePlayerHole1\",\"Block\":1,\"ArrowDirection\":0},\"Hole2\":{\"Name\":\"guidePlayerHole2\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"「勝敗予想」では1回戦につき最大5回まで、「グループ突破予想/優勝予想」では同時に最大5人までBET可能です！\\n現在のBETレートはここから確認できますよ！\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideBetInfoHole\",\"Block\":1}}]}],\"Conditions\":[17],\"ProgressTutorials\":[78]}"
+  },
+  {
+    "type": "TutorialMaster",
+    "Id": 20052,
+    "Category": "FreeTutorial",
+    "StageType": "CircleBattleSecondHalf",
+    "UnlockFunctionMasterId": null,
+    "EpisodeMasterId": null,
+    "SceneFrameOrder": null,
+    "QuestMasterId": null,
+    "CharacterMasterId": null,
+    "SnsTimelineMasterId": null,
+    "TalkMasterId": null,
+    "ShopProductMasterId": null,
+    "GachaMasterId": null,
+    "GradualMissionGroupMasterId": null,
+    "DetailClearCondition": null,
+    "EffectJson": "{\"Performances\":[{\"PerformAt\":\"CircleBattleSecondHalfLocation\",\"Frames\":[{\"Text\":\"ピコピコピーン！\\nマスター！サークル制圧戦の後半戦が始まりましたね！\",\"Character\":\"n10001\",\"VoiceAssetId\":\"0/81\"},{\"Text\":\"制圧戦ではボスを倒したり、ダメージを一定以上与える事で貢献度PTが獲得できます！\\nここで表示されているのはサークル全員の貢献度PTになりますよ！\",\"Character\":\"n10001\",\"PositionType\":2,\"Hole1\":{\"Name\":\"guideScoreViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"ここでは、マスターが集めた貢献度PTが表示されます！\",\"Character\":\"n10001\",\"PositionType\":2,\"Hole1\":{\"Name\":\"guideRecordViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"そしてこちらには、サークル内のメンバーランキングが表示されますよ！\",\"Character\":\"n10001\",\"PositionType\":2,\"Hole1\":{\"Name\":\"guideRankingViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"サークル全員で獲得した貢献度PTに応じて報酬が貰えます！\\nぜひサークルメンバーと協力して、貢献度PTを集めていきましょう！\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideRewardViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"もしボスを倒しきれなくても、サークルメンバーに「救援」を頼めるので安心してくださいね！\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideAssistButton\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"救援には1日3回まで参加できて、敵を倒したり、ダメージを一定以上与えれば貢献度PTが獲得できます！\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideAssistButton\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"ボスとの戦いを有利に進められる「作戦バフ」についてもご紹介しますね！\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideStrategyBuffButton\",\"Block\":1,\"ArrowDirection\":0}},{\"Hole1\":{\"Name\":\"guideStrategyBuffButton\"}}]},{\"PerformAt\":\"CircleBattleSecondHalfStrategyBuff\",\"Frames\":[{\"Text\":\"作戦バフは、サークルの貢献度PTを消費してサークルメンバー全員を強化できる機能です！\",\"Character\":\"n10001\"},{\"Text\":\"解放やレベルアップはリーダーのみが行えるので、サークル内で連携を取りながら進めてみてくださいね！\",\"Character\":\"n10001\"}],\"OnTheWay\":1,\"CallbackAtEnd\":\"GUIDE_TriggerDifficultySettingsHeaderGuide\"},{\"PerformAt\":\"HeaderGuide\",\"Frames\":[{\"Hole1\":{\"Name\":\"guideBackHole\"}}],\"OnTheWay\":1},{\"PerformAt\":\"CircleBattleSecondHalfLocationEnd\",\"Frames\":[{\"Text\":\"サークルメンバー全員で獲得した貢献度PTがランキング上位に入ると、称号などの報酬も獲得できますよ！\",\"Character\":\"n10001\",\"PositionType\":2,\"Hole1\":{\"Name\":\"guideGroupRankingViewHole\",\"Block\":1,\"ArrowDirection\":0},\"Hole2\":{\"Name\":\"guideScoreViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"ランキングはこれまでの最大獲得量で競うため、作戦バフで貢献度PTを消費しても順位には影響しません！\",\"Character\":\"n10001\",\"PositionType\":2,\"Hole1\":{\"Name\":\"guideGroupRankingViewHole\",\"Block\":1,\"ArrowDirection\":0},\"Hole2\":{\"Name\":\"guideScoreViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"それじゃあ、さっそくボスの挑戦画面を覗いてみましょう！\",\"Character\":\"n10001\"},{\"Hole1\":{\"Name\":\"guideCloseButtonHole\"}}]},{\"PerformAt\":\"CircleBattleSecondHalfDifficultySetting\",\"Frames\":[{\"Text\":\"後半戦では、挑戦するボスの強さを調整できますよ！\\n脅威度を設定して自分に合った強さのボスに挑みましょう！\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideAfflictionSettingViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"「殲滅戦 Lv」や「合計脅威度Lv」を上げるほど、獲得できる貢献度PTが増えますよ！\\nぜひ高難易度に挑戦してみてくださいね！\",\"Character\":\"n10001\",\"PositionType\":2,\"Hole1\":{\"Name\":\"guideInfoViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"ボスを討伐時に獲得できる貢献度PTが表示されてますよ！\\nボスが討伐されるとダメージを一定以上与えたメンバーでこの貢献度PTが分配されますよ！\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guidePointViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"与えたダメージが多いほど分配される貢献度PTが多くなるので頑張ってくださいね！\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guidePointViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"自発挑戦は1日に1回しかできないので、注意ですよ！\\n設定した脅威度で倒せるか確かめたいときは模擬戦で検証してみるのがおススメです！\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideMockBattleButton\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"それじゃあ準備が整い次第、ボスに挑戦です！\\nサークルのみんなと力を合わせて、ランキング1位を目指しましょう！！\",\"Character\":\"n10001\"}]}],\"Conditions\":[17],\"ProgressTutorials\":[79]}"
+  },
+  {
+    "type": "TutorialMaster",
+    "Id": 20053,
+    "Category": "FreeTutorial",
+    "StageType": "CircleBattleAssist",
+    "UnlockFunctionMasterId": null,
+    "EpisodeMasterId": null,
+    "SceneFrameOrder": null,
+    "QuestMasterId": null,
+    "CharacterMasterId": null,
+    "SnsTimelineMasterId": null,
+    "TalkMasterId": null,
+    "ShopProductMasterId": null,
+    "GachaMasterId": null,
+    "GradualMissionGroupMasterId": null,
+    "DetailClearCondition": null,
+    "EffectJson": "{\"Performances\":[{\"PerformAt\":\"CircleBattleAssist\",\"Frames\":[{\"Text\":\"仲間の救援に向かうなんて流石マスターです！\\nそんなマスターに救援についてご紹介しますよ！\",\"Character\":\"n10001\",\"VoiceAssetId\":\"0/81\"},{\"Text\":\"救援とは、サークルメンバーが倒しきれなかったボスをみんなで協力して倒す機能です！\\nマスターが倒せなかったボスもこちらに表示されますよ！\",\"Character\":\"n10001\",\"Hole1\":{\"Name\":\"guideScrollViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"優先して倒したいボスがいれば、推奨設定を活用してくださいね！\",\"Character\":\"n10001\",\"PositionType\":2,\"Hole1\":{\"Name\":\"guideCellViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"推奨設定はサークルリーダーしかできませんが、設定されたボスはサークルメンバーに共有されるため、みんなで狙いを合わせやすくなりますよ！\",\"Character\":\"n10001\",\"PositionType\":2,\"Hole1\":{\"Name\":\"guideCellViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"時間内にボスを討伐できずに逃亡されてしまうと、与えたダメージに応じた貢献度PTしか獲得できないので気をつけてくださいね……！\",\"Character\":\"n10001\",\"PositionType\":2,\"Hole1\":{\"Name\":\"guideCellTimerViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"サークルメンバーと協力して、必ず制限時間内の討伐を目指しましょう！\",\"Character\":\"n10001\",\"PositionType\":2,\"Hole1\":{\"Name\":\"guideCellTimerViewHole\",\"Block\":1,\"ArrowDirection\":0}},{\"Text\":\"それではマスター！\\n仲間と一緒に頑張ってくださいね！\",\"Character\":\"n10001\"}]}],\"Conditions\":[17],\"ProgressTutorials\":[80]}"
   }
 ]

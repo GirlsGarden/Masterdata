@@ -811,6 +811,51 @@
   },
   {
     "type": "HomeIllustrationMaster",
+    "Id": 100091,
+    "Order": 85,
+    "GroupNumber": 78,
+    "Type": "MainQuest",
+    "EpisodeMasterId": 103301,
+    "AssetId": "1430"
+  },
+  {
+    "type": "HomeIllustrationMaster",
+    "Id": 100092,
+    "Order": 86,
+    "GroupNumber": 79,
+    "Type": "MainQuest",
+    "EpisodeMasterId": 103401,
+    "AssetId": "1440"
+  },
+  {
+    "type": "HomeIllustrationMaster",
+    "Id": 100093,
+    "Order": 87,
+    "GroupNumber": 80,
+    "Type": "MainQuest",
+    "EpisodeMasterId": 103508,
+    "AssetId": "1460"
+  },
+  {
+    "type": "HomeIllustrationMaster",
+    "Id": 100094,
+    "Order": 88,
+    "GroupNumber": 81,
+    "Type": "MainQuest",
+    "EpisodeMasterId": 103516,
+    "AssetId": "1470"
+  },
+  {
+    "type": "HomeIllustrationMaster",
+    "Id": 100095,
+    "Order": 89,
+    "GroupNumber": 82,
+    "Type": "MainQuest",
+    "EpisodeMasterId": 103517,
+    "AssetId": "1480"
+  },
+  {
+    "type": "HomeIllustrationMaster",
     "Id": 200001,
     "Order": 1,
     "GroupNumber": 1,
@@ -2230,5 +2275,41 @@
     "Type": "Mg",
     "EpisodeMasterId": 202106,
     "AssetId": "10870"
+  },
+  {
+    "type": "HomeIllustrationMaster",
+    "Id": 300086,
+    "Order": 85,
+    "GroupNumber": 84,
+    "Type": "Mg",
+    "EpisodeMasterId": 103403,
+    "AssetId": "1490"
+  },
+  {
+    "type": "HomeIllustrationMaster",
+    "Id": 300087,
+    "Order": 86,
+    "GroupNumber": 85,
+    "Type": "Mg",
+    "EpisodeMasterId": 103403,
+    "AssetId": "1500"
+  },
+  {
+    "type": "HomeIllustrationMaster",
+    "Id": 300088,
+    "Order": 87,
+    "GroupNumber": 86,
+    "Type": "Mg",
+    "EpisodeMasterId": 103508,
+    "AssetId": "1510"
+  },
+  {
+    "type": "HomeIllustrationMaster",
+    "Id": 300089,
+    "Order": 88,
+    "GroupNumber": 87,
+    "Type": "Mg",
+    "EpisodeMasterId": 103516,
+    "AssetId": "1520"
   }
 ]

@@ -2153,6 +2153,102 @@
   },
   {
     "type": "SceneBranchSelectionMaster",
+    "Id": 10330111,
+    "SceneBranchMasterId": 1033011,
+    "Answer": "ずいぶん堂々としているな",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10330112,
+    "SceneBranchMasterId": 1033011,
+    "Answer": "余裕たっぷりだ",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10330611,
+    "SceneBranchMasterId": 1033061,
+    "Answer": "お淑やかそうなのがイゾルデ",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10330612,
+    "SceneBranchMasterId": 1033061,
+    "Answer": "煽ってきそうなのがヴェラ",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10340111,
+    "SceneBranchMasterId": 1034011,
+    "Answer": "歴史的な瞬間だな",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10340112,
+    "SceneBranchMasterId": 1034011,
+    "Answer": "本当の友好につなげたい",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10340121,
+    "SceneBranchMasterId": 1034012,
+    "Answer": "アヤの様子を見る",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10340122,
+    "SceneBranchMasterId": 1034012,
+    "Answer": "白奈の様子を見る",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10340311,
+    "SceneBranchMasterId": 1034031,
+    "Answer": "ヴェラの動きを見る",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10340312,
+    "SceneBranchMasterId": 1034031,
+    "Answer": "イゾルデの動きを見る",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10340411,
+    "SceneBranchMasterId": 1034041,
+    "Answer": "（イゾルデ、実はヴェラと仲がいい？）",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10340412,
+    "SceneBranchMasterId": 1034041,
+    "Answer": "（ヴェラ、実はイゾルデと仲がいい？）",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
     "Id": 20020311,
     "SceneBranchMasterId": 2002031,
     "Answer": "倒していい障害物を決めるとかか？",
@@ -4820,6 +4916,22 @@
     "Id": 40014012,
     "SceneBranchMasterId": 4001401,
     "Answer": "ぬるめでじっくりが好きだな",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 40014111,
+    "SceneBranchMasterId": 4001411,
+    "Answer": "強い信念だな",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 40014112,
+    "SceneBranchMasterId": 4001411,
+    "Answer": "無理はしないでくれよ",
     "IsSelectSuccess": null,
     "SceneBranchSelectAffectionMasterId": null
   },
@@ -12342,6 +12454,70 @@
     "Answer": "少しだけだぞ？",
     "IsSelectSuccess": false,
     "SceneBranchSelectAffectionMasterId": 1553021
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61227011,
+    "SceneBranchMasterId": 6122701,
+    "Answer": "やってみる",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1623011
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61227012,
+    "SceneBranchMasterId": 6122701,
+    "Answer": "やめておく",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1623012
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61228011,
+    "SceneBranchMasterId": 6122801,
+    "Answer": "聖女だからか？",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1623011
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61228012,
+    "SceneBranchMasterId": 6122801,
+    "Answer": "育ちがいいんだな",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1623012
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61229011,
+    "SceneBranchMasterId": 6122901,
+    "Answer": "みんな忙しいと伝える",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1623011
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61229012,
+    "SceneBranchMasterId": 6122901,
+    "Answer": "話しかけ方を教える",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1623012
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61230011,
+    "SceneBranchMasterId": 6123001,
+    "Answer": "いい歌だった",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1623011
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61230012,
+    "SceneBranchMasterId": 6123001,
+    "Answer": "いい歌声だった",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1623012
   },
   {
     "type": "SceneBranchSelectionMaster",

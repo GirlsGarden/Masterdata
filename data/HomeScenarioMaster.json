@@ -1792,6 +1792,24 @@
   },
   {
     "type": "HomeScenarioMaster",
+    "Id": 212,
+    "Order": 200,
+    "EpisodeMasterId": 400141,
+    "IsAnimation": true,
+    "AssetId": "c162301",
+    "AnimationNumber": null
+  },
+  {
+    "type": "HomeScenarioMaster",
+    "Id": 213,
+    "Order": 201,
+    "EpisodeMasterId": 400141,
+    "IsAnimation": false,
+    "AssetId": "c162301",
+    "AnimationNumber": null
+  },
+  {
+    "type": "HomeScenarioMaster",
     "Id": 2000,
     "Order": 1000,
     "EpisodeMasterId": 500003,
@@ -2553,6 +2571,15 @@
     "EpisodeMasterId": 500060,
     "IsAnimation": true,
     "AssetId": "30056_ep",
+    "AnimationNumber": null
+  },
+  {
+    "type": "HomeScenarioMaster",
+    "Id": 2085,
+    "Order": 1085,
+    "EpisodeMasterId": 500061,
+    "IsAnimation": true,
+    "AssetId": "s200034",
     "AnimationNumber": null
   }
 ]

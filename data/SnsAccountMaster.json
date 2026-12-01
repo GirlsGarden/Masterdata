@@ -1261,6 +1261,51 @@
   },
   {
     "type": "SnsAccountMaster",
+    "Id": 160301,
+    "Type": "Character",
+    "DisplayName": "ヴェラ・イスクロヴァ",
+    "Name": "@Vera_I",
+    "AssetId": "160301s",
+    "CharacterMasterId": null
+  },
+  {
+    "type": "SnsAccountMaster",
+    "Id": 161301,
+    "Type": "Character",
+    "DisplayName": "イゾルデ・ファルケンラート",
+    "Name": "@Isolde_F",
+    "AssetId": "161301s",
+    "CharacterMasterId": null
+  },
+  {
+    "type": "SnsAccountMaster",
+    "Id": 162301,
+    "Type": "Character",
+    "DisplayName": "リーリヤ・オリエンス「聖導神国の聖女」",
+    "Name": "@Liliya_O",
+    "AssetId": "162301",
+    "CharacterMasterId": 162301
+  },
+  {
+    "type": "SnsAccountMaster",
+    "Id": 163301,
+    "Type": "Character",
+    "DisplayName": "アヤ・モノヴェ「辺境軍国の武人」",
+    "Name": "@Aya_M",
+    "AssetId": "163301s",
+    "CharacterMasterId": 163301
+  },
+  {
+    "type": "SnsAccountMaster",
+    "Id": 164301,
+    "Type": "Character",
+    "DisplayName": "エヴァ・プリマ",
+    "Name": "@Eva_P",
+    "AssetId": "164301s",
+    "CharacterMasterId": null
+  },
+  {
+    "type": "SnsAccountMaster",
     "Id": 500301,
     "Type": "Character",
     "DisplayName": "オルガ・ヴォルコワ＆ナージャ・ヴォルコワ「繋がり合う母娘の絆」",

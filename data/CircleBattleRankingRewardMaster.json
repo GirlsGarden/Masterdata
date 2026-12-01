@@ -691,5 +691,104 @@
     "MinRankingPercent": 0.81,
     "MaxRankingPercent": 1,
     "RewardPackageMasterId": 2080009
+  },
+  {
+    "type": "CircleBattleRankingRewardMaster",
+    "Id": 64,
+    "CircleBattleMasterId": 8,
+    "Order": 1,
+    "MinRanking": 1,
+    "MaxRanking": 10,
+    "MinRankingPercent": null,
+    "MaxRankingPercent": null,
+    "RewardPackageMasterId": 2080028
+  },
+  {
+    "type": "CircleBattleRankingRewardMaster",
+    "Id": 65,
+    "CircleBattleMasterId": 8,
+    "Order": 2,
+    "MinRanking": 11,
+    "MaxRanking": 50,
+    "MinRankingPercent": null,
+    "MaxRankingPercent": null,
+    "RewardPackageMasterId": 2080029
+  },
+  {
+    "type": "CircleBattleRankingRewardMaster",
+    "Id": 66,
+    "CircleBattleMasterId": 8,
+    "Order": 3,
+    "MinRanking": 51,
+    "MaxRanking": 100,
+    "MinRankingPercent": null,
+    "MaxRankingPercent": null,
+    "RewardPackageMasterId": 2080030
+  },
+  {
+    "type": "CircleBattleRankingRewardMaster",
+    "Id": 67,
+    "CircleBattleMasterId": 8,
+    "Order": 4,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0,
+    "MaxRankingPercent": 0.1,
+    "RewardPackageMasterId": 2080004
+  },
+  {
+    "type": "CircleBattleRankingRewardMaster",
+    "Id": 68,
+    "CircleBattleMasterId": 8,
+    "Order": 5,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0.11,
+    "MaxRankingPercent": 0.2,
+    "RewardPackageMasterId": 2080005
+  },
+  {
+    "type": "CircleBattleRankingRewardMaster",
+    "Id": 69,
+    "CircleBattleMasterId": 8,
+    "Order": 6,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0.21,
+    "MaxRankingPercent": 0.3,
+    "RewardPackageMasterId": 2080006
+  },
+  {
+    "type": "CircleBattleRankingRewardMaster",
+    "Id": 70,
+    "CircleBattleMasterId": 8,
+    "Order": 7,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0.31,
+    "MaxRankingPercent": 0.5,
+    "RewardPackageMasterId": 2080007
+  },
+  {
+    "type": "CircleBattleRankingRewardMaster",
+    "Id": 71,
+    "CircleBattleMasterId": 8,
+    "Order": 8,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0.51,
+    "MaxRankingPercent": 0.8,
+    "RewardPackageMasterId": 2080008
+  },
+  {
+    "type": "CircleBattleRankingRewardMaster",
+    "Id": 72,
+    "CircleBattleMasterId": 8,
+    "Order": 9,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0.81,
+    "MaxRankingPercent": 1,
+    "RewardPackageMasterId": 2080009
   }
 ]

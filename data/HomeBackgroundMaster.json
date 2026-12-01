@@ -1294,5 +1294,61 @@
     "Order": 972,
     "UnlockGemQuantity": 100,
     "AssetId": "80322"
+  },
+  {
+    "type": "HomeBackgroundMaster",
+    "Id": 163,
+    "Name": "ヒロイン私室E_昼",
+    "Order": 1022,
+    "UnlockGemQuantity": 100,
+    "AssetId": "20112"
+  },
+  {
+    "type": "HomeBackgroundMaster",
+    "Id": 164,
+    "Name": "ヒロイン私室E_夕",
+    "Order": 1023,
+    "UnlockGemQuantity": 100,
+    "AssetId": "20113"
+  },
+  {
+    "type": "HomeBackgroundMaster",
+    "Id": 165,
+    "Name": "ヒロイン私室E_夜",
+    "Order": 1024,
+    "UnlockGemQuantity": 100,
+    "AssetId": "20114"
+  },
+  {
+    "type": "HomeBackgroundMaster",
+    "Id": 166,
+    "Name": "ヒロイン私室E_特殊1",
+    "Order": 1025,
+    "UnlockGemQuantity": 100,
+    "AssetId": "20115"
+  },
+  {
+    "type": "HomeBackgroundMaster",
+    "Id": 167,
+    "Name": "港_夜",
+    "Order": 974,
+    "UnlockGemQuantity": 100,
+    "AssetId": "80324"
+  },
+  {
+    "type": "HomeBackgroundMaster",
+    "Id": 168,
+    "Name": "港_特殊1",
+    "Order": 975,
+    "UnlockGemQuantity": 100,
+    "AssetId": "80325"
+  },
+  {
+    "type": "HomeBackgroundMaster",
+    "Id": 169,
+    "Name": "生徒会室_夜",
+    "Order": 284,
+    "UnlockGemQuantity": 100,
+    "AssetId": "50014"
   }
 ]

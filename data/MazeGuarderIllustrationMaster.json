@@ -541,6 +541,15 @@
   },
   {
     "type": "MazeGuarderIllustrationMaster",
+    "Id": 1141,
+    "Order": 1,
+    "MMazeGuarderId": 114,
+    "MEpisodeId": null,
+    "IllustType": "ThreeViewDiagram",
+    "AssetId": "3201"
+  },
+  {
+    "type": "MazeGuarderIllustrationMaster",
     "Id": 9001,
     "Order": 1,
     "MMazeGuarderId": 900,

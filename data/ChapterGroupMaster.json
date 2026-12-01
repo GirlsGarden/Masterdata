@@ -130,5 +130,16 @@
     "BannerAssetId": "1011",
     "BackgroundAssetType": "Adventure",
     "BackgroundAssetId": "1400"
+  },
+  {
+    "type": "ChapterGroupMaster",
+    "Id": 1012,
+    "Title": "1章",
+    "SubTitle": "サブタイトル",
+    "Description": "説明文",
+    "Order": 13,
+    "BannerAssetId": "1012",
+    "BackgroundAssetType": "Adventure",
+    "BackgroundAssetId": "1430"
   }
 ]

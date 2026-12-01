@@ -2611,6 +2611,24 @@
   },
   {
     "type": "ItemMaster",
+    "Id": 40105,
+    "Category": "CharacterLimitBreak",
+    "Rarity": "Ssr",
+    "Name": "リーリヤ・オリエンス[聖導神国の聖女]のスタイルカード",
+    "Description": "生徒の限界突破に必要なアイテム。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "40105",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 1104,
+    "StartDate": null,
+    "EndDate": null
+  },
+  {
+    "type": "ItemMaster",
     "Id": 50001,
     "Category": "SkillLevelUp",
     "Rarity": "R",
@@ -3776,8 +3794,8 @@
     "AssetId": "eventPoint_orange",
     "ItemAcquisitionLocationGroupMasterId": null,
     "Order": 210,
-    "StartDate": "2026-04-14T12:30:00+09:00",
-    "EndDate": "2026-05-05T04:59:59+09:00"
+    "StartDate": "2026-12-01T12:30:00+09:00",
+    "EndDate": "2026-12-22T04:59:59+09:00"
   },
   {
     "type": "ItemMaster",
@@ -4282,6 +4300,24 @@
     "Order": 206,
     "StartDate": null,
     "EndDate": null
+  },
+  {
+    "type": "ItemMaster",
+    "Id": 110039,
+    "Category": "Exchange",
+    "Rarity": "R",
+    "Name": "イベントポイント",
+    "Description": "新章イベント「渡界邂逅」で獲得できる交換アイテム。\\n何かが記録された媒体。",
+    "MaxStock": 999999999,
+    "Consumable": false,
+    "ExpireDays": null,
+    "ConsumeType": "None",
+    "ConsumeRequiredQuantity": null,
+    "AssetId": "eventPoint_green",
+    "ItemAcquisitionLocationGroupMasterId": null,
+    "Order": 209,
+    "StartDate": "2026-12-01T12:30:00+09:00",
+    "EndDate": "2026-12-22T04:59:59+09:00"
   },
   {
     "type": "ItemMaster",

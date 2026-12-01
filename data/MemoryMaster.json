@@ -451,6 +451,29 @@
   },
   {
     "type": "MemoryMaster",
+    "Id": 10024,
+    "Rarity": "Sr",
+    "Name": "何故上手くいかないのだ！",
+    "Description": "申してみよ！！　私が『小さい』から……\\n小さいから、迫力を出せぬ人間だと思っておったのか！！",
+    "AssetId": "10038",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 1,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400289,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "type": "MemoryMaster",
     "Id": 10025,
     "Rarity": "Sr",
     "Name": "知らない世界の知らない彼女",
@@ -3912,6 +3935,76 @@
   },
   {
     "type": "MemoryMaster",
+    "Id": 20102,
+    "Rarity": "Ssr",
+    "Name": "聖女のお仕事",
+    "Description": "ひとりでも多くの方の力になれますように――\\n私はいつも、そう祈っています。",
+    "AssetId": "162301",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 162,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400290,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Smart",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400291,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "type": "MemoryMaster",
+    "Id": 20103,
+    "Rarity": "Ssr",
+    "Name": "アヤの完璧な計画",
+    "Description": "そこで見ていろ。\\nヤシマに伝わる型稽古を披露してやろう。",
+    "AssetId": "163301",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 163,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400292,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 2,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400293,
+        "IsTargetingFriendlyParty": false
+      }
+    ],
+    "IsReleased": false
+  },
+  {
+    "type": "MemoryMaster",
     "Id": 30001,
     "Rarity": "Ur",
     "Name": "Sirius Sugar",
@@ -5146,5 +5239,15 @@
       }
     ],
     "IsReleased": true
+  },
+  {
+    "type": "MemoryMaster",
+    "Id": 30047,
+    "Rarity": "Ur",
+    "Name": "あたしを焦がさないで",
+    "Description": "あーもう……そうだよ。キミの言葉に、ホッとしたんだ。\nあの子たちにキミを取られるんじゃないかと思ってたから。",
+    "AssetId": "30059",
+    "Highlights": null,
+    "IsReleased": false
   }
 ]

@@ -2471,6 +2471,16 @@
   },
   {
     "type": "ShopProductThingMaster",
+    "Id": 981,
+    "ShopProductPackageMasterId": 98,
+    "Order": 1,
+    "IsBonus": false,
+    "ThingType": "Memory",
+    "ThingId": 30047,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "ShopProductThingMaster",
     "Id": 6110,
     "ShopProductPackageMasterId": 61,
     "Order": 10,

@@ -61,5 +61,14 @@
     "CharacterSchoolMasterId": 6,
     "AssetId": "7",
     "IsOwnedOnly": false
+  },
+  {
+    "type": "SpotAreaMaster",
+    "Id": 8,
+    "Name": "庁舎ゲストエリア",
+    "Description": "学園の行政機関が集中している区域。伝統的な建築物から近未来的な意匠を取り入れたビルなど、伝統とモダンが融合した風景が広がっている。主に学園への来訪者が滞在するエリアで、不自由することがないよう取り計らわれている。",
+    "CharacterSchoolMasterId": 10,
+    "AssetId": "8",
+    "IsOwnedOnly": false
   }
 ]

@@ -1,0 +1,12 @@
+[
+  {
+    "type": "CircleBattleBossLevelScalingMaster",
+    "Id": 1,
+    "MinLevel": 100,
+    "MaxLevel": 300,
+    "HpMultiplierPerLevel": 1.012,
+    "AttackMultiplierPerLevel": 1.01,
+    "DefenseMultiplierPerLevel": 1.005,
+    "SpeedMultiplierPerLevel": 1.0025
+  }
+]

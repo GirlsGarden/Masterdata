@@ -1225,6 +1225,18 @@
   },
   {
     "type": "TalkMaster",
+    "Id": 1623011,
+    "CallCharacterMasterId": 162301,
+    "Order": 162001,
+    "Title": "聖女のお願い",
+    "IsVideoTalk": false,
+    "CharacterMasterId": 162301,
+    "AffectionLevel": null,
+    "LocationNodeMasterId": null,
+    "EpisodeMasterId": 400141
+  },
+  {
+    "type": "TalkMaster",
     "Id": 5003011,
     "CallCharacterMasterId": 500301,
     "Order": 500001,

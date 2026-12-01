@@ -4748,5 +4748,45 @@
     "CharacterMasterId": 145302,
     "AffectionLevel": 8,
     "LocationNodeMasterId": null
+  },
+  {
+    "type": "SnsTimelineMaster",
+    "Id": 400414,
+    "Type": "Character",
+    "Order": 414,
+    "EventMasterId": null,
+    "CharacterMasterId": 162301,
+    "AffectionLevel": 2,
+    "LocationNodeMasterId": null
+  },
+  {
+    "type": "SnsTimelineMaster",
+    "Id": 400415,
+    "Type": "Character",
+    "Order": 415,
+    "EventMasterId": null,
+    "CharacterMasterId": 162301,
+    "AffectionLevel": 4,
+    "LocationNodeMasterId": null
+  },
+  {
+    "type": "SnsTimelineMaster",
+    "Id": 400416,
+    "Type": "Character",
+    "Order": 416,
+    "EventMasterId": null,
+    "CharacterMasterId": 162301,
+    "AffectionLevel": 6,
+    "LocationNodeMasterId": null
+  },
+  {
+    "type": "SnsTimelineMaster",
+    "Id": 400417,
+    "Type": "Character",
+    "Order": 417,
+    "EventMasterId": null,
+    "CharacterMasterId": 162301,
+    "AffectionLevel": 8,
+    "LocationNodeMasterId": null
   }
 ]
