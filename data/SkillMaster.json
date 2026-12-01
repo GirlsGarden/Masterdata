@@ -182974,7 +182974,7 @@
   {
     "type": "SkillMaster",
     "Id": 400291,
-    "Name": "回復量上昇【スマート】",
+    "Name": "回復量上昇【ENタイプ】",
     "Type": "Passive",
     "Kind": "Support",
     "AdditionalKinds": [
@@ -182995,7 +182995,7 @@
       {
         "type": "SkillDescriptionTemplate",
         "Level": 1,
-        "Template": "戦闘開始時に発動。スマート属性の味方のHP回復量を{buff}%上昇させる"
+        "Template": "戦闘開始時に発動。ENタイプの味方のHP回復量を{buff}%上昇させる"
       }
     ],
     "TemplateTags": [
@@ -183020,8 +183020,8 @@
     "DisplayTargetPriority": null,
     "DisplaySkillEffects": "ReceivedHealing",
     "DisplaySkillRangeTargets": "None",
-    "DisplaySkillTypeTargets": "None",
-    "DisplaySkillAttributeTargets": "Smart",
+    "DisplaySkillTypeTargets": "Energy",
+    "DisplaySkillAttributeTargets": "None",
     "DisplaySkillRoleTargets": "None",
     "DisplaySkillOtherTargets": "None"
   },
