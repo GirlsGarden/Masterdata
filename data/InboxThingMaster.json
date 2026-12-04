@@ -151,23 +151,5 @@
     "ThingType": "Item",
     "ThingId": 90005,
     "ThingQuantity": 1
-  },
-  {
-    "type": "InboxThingMaster",
-    "Id": 1411,
-    "InboxMasterId": 141,
-    "Order": 1,
-    "ThingType": "Item",
-    "ThingId": 110022,
-    "ThingQuantity": 30000
-  },
-  {
-    "type": "InboxThingMaster",
-    "Id": 1412,
-    "InboxMasterId": 141,
-    "Order": 1,
-    "ThingType": "Item",
-    "ThingId": 110038,
-    "ThingQuantity": 100
   }
 ]
