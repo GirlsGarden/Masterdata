@@ -4001,7 +4001,7 @@
         "IsTargetingFriendlyParty": false
       }
     ],
-    "IsReleased": false
+    "IsReleased": true
   },
   {
     "type": "MemoryMaster",
@@ -5246,8 +5246,33 @@
     "Rarity": "Ur",
     "Name": "あたしを焦がさないで",
     "Description": "あーもう……そうだよ。キミの言葉に、ホッとしたんだ。\nあの子たちにキミを取られるんじゃないかと思ってたから。",
-    "AssetId": "30059",
-    "Highlights": null,
+    "AssetId": "30046",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 56,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400294,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 7,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400295,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
     "IsReleased": false
   }
 ]

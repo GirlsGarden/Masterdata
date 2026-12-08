@@ -664,6 +664,19 @@
   },
   {
     "type": "ChapterMaster",
+    "Id": 200008,
+    "Title": "SECOND",
+    "SubTitle": "イベントストーリー",
+    "Order": 2,
+    "EventMasterId": 1007,
+    "AssetId": "2007",
+    "Overview": "",
+    "ChapterGroupMasterId": null,
+    "Interlude": "",
+    "LoggedInActivateMasterId": 1
+  },
+  {
+    "type": "ChapterMaster",
     "Id": 200009,
     "Title": "FIRST",
     "SubTitle": "イベントストーリー",

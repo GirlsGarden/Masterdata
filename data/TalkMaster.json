@@ -1237,6 +1237,18 @@
   },
   {
     "type": "TalkMaster",
+    "Id": 1633011,
+    "CallCharacterMasterId": 163301,
+    "Order": 163001,
+    "Title": "カタい事務連絡？",
+    "IsVideoTalk": false,
+    "CharacterMasterId": 163301,
+    "AffectionLevel": null,
+    "LocationNodeMasterId": null,
+    "EpisodeMasterId": 400142
+  },
+  {
+    "type": "TalkMaster",
     "Id": 5003011,
     "CallCharacterMasterId": 500301,
     "Order": 500001,

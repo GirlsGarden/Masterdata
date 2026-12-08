@@ -2249,6 +2249,70 @@
   },
   {
     "type": "SceneBranchSelectionMaster",
+    "Id": 10350811,
+    "SceneBranchMasterId": 1035081,
+    "Answer": "ヴェラの砲口を見る",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10350812,
+    "SceneBranchMasterId": 1035081,
+    "Answer": "イゾルデの槍を見る",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10351611,
+    "SceneBranchMasterId": 1035161,
+    "Answer": "ヴェラの銃口を見る",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10351612,
+    "SceneBranchMasterId": 1035161,
+    "Answer": "イゾルデの槍を見る",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10351711,
+    "SceneBranchMasterId": 1035171,
+    "Answer": "（いい笑顔だ）",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10351712,
+    "SceneBranchMasterId": 1035171,
+    "Answer": "（ふたりとも……）",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10351811,
+    "SceneBranchMasterId": 1035181,
+    "Answer": "（いい笑顔だ）",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 10351812,
+    "SceneBranchMasterId": 1035181,
+    "Answer": "（ふたりとも……）",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
     "Id": 20020311,
     "SceneBranchMasterId": 2002031,
     "Answer": "倒していい障害物を決めるとかか？",
@@ -4932,6 +4996,22 @@
     "Id": 40014112,
     "SceneBranchMasterId": 4001411,
     "Answer": "無理はしないでくれよ",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 40014211,
+    "SceneBranchMasterId": 4001421,
+    "Answer": "見事な動きだったな",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 40014212,
+    "SceneBranchMasterId": 4001421,
+    "Answer": "無駄のない型だったな",
     "IsSelectSuccess": null,
     "SceneBranchSelectAffectionMasterId": null
   },
@@ -12518,6 +12598,70 @@
     "Answer": "いい歌声だった",
     "IsSelectSuccess": false,
     "SceneBranchSelectAffectionMasterId": 1623012
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61231011,
+    "SceneBranchMasterId": 6123101,
+    "Answer": "アヤと話しに来た",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1633011
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61231012,
+    "SceneBranchMasterId": 6123101,
+    "Answer": "アヤを見に来た",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1633012
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61232011,
+    "SceneBranchMasterId": 6123201,
+    "Answer": "しっかり者だからな",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1633011
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61232012,
+    "SceneBranchMasterId": 6123201,
+    "Answer": "俺はどうだ？",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1633012
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61233011,
+    "SceneBranchMasterId": 6123301,
+    "Answer": "食事に誘う",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1633011
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61233012,
+    "SceneBranchMasterId": 6123301,
+    "Answer": "なかったことにする",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1633012
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61234011,
+    "SceneBranchMasterId": 6123401,
+    "Answer": "いなくなった方がいいか？",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1633011
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61234012,
+    "SceneBranchMasterId": 6123401,
+    "Answer": "それはすまなかった",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1633012
   },
   {
     "type": "SceneBranchSelectionMaster",

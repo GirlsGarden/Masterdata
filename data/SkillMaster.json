@@ -56086,10 +56086,10 @@
       }
     ],
     "ResourceCost": 1,
-    "CoolTime": 1,
+    "CoolTime": null,
     "Features": "None",
     "DefaultMaxLevel": 10,
-    "CoolTimeUpdateTiming": "ManeuverEnd",
+    "CoolTimeUpdateTiming": null,
     "DescriptionTemplates": [
       {
         "type": "SkillDescriptionTemplate",
@@ -116574,12 +116574,22 @@
       {
         "type": "SkillTemplateTag",
         "TagName": "威力",
-        "InterpolationMode": "Fixed",
+        "InterpolationMode": "Linear",
         "Values": [
           {
             "type": "TagValue",
             "Level": 1,
             "Value": 30
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 46.8
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 63.6
           }
         ]
       }
@@ -116628,12 +116638,47 @@
       {
         "type": "SkillTemplateTag",
         "TagName": "威力",
-        "InterpolationMode": "Fixed",
+        "InterpolationMode": "Linear",
         "Values": [
           {
             "type": "TagValue",
             "Level": 1,
             "Value": 50
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 53.11
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 59.33
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 62.44
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 68.66
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 71.77
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 78
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 106
           }
         ]
       }
@@ -116722,10 +116767,10 @@
       }
     ],
     "ResourceCost": 1,
-    "CoolTime": null,
+    "CoolTime": 1,
     "Features": "None",
     "DefaultMaxLevel": 10,
-    "CoolTimeUpdateTiming": null,
+    "CoolTimeUpdateTiming": "ManeuverEnd",
     "DescriptionTemplates": [
       {
         "type": "SkillDescriptionTemplate",
@@ -158846,7 +158891,7 @@
   {
     "type": "SkillMaster",
     "Id": 230556,
-    "Name": "Fフォローミサイル",
+    "Name": "Fフォローショット",
     "Type": "Passive",
     "Kind": "Attack",
     "AdditionalKinds": [
@@ -158874,12 +158919,47 @@
       {
         "type": "SkillTemplateTag",
         "TagName": "威力",
-        "InterpolationMode": "Fixed",
+        "InterpolationMode": "Linear",
         "Values": [
           {
             "type": "TagValue",
             "Level": 1,
             "Value": 75
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 79.66
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 88.99
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 93.66
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 102.99
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 107.66
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 117
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 159
           }
         ]
       }
@@ -159141,10 +159221,10 @@
       }
     ],
     "ResourceCost": 1,
-    "CoolTime": 1,
+    "CoolTime": null,
     "Features": "None",
     "DefaultMaxLevel": 10,
-    "CoolTimeUpdateTiming": "ManeuverEnd",
+    "CoolTimeUpdateTiming": null,
     "DescriptionTemplates": [
       {
         "type": "SkillDescriptionTemplate",

@@ -7271,6 +7271,26 @@
   },
   {
     "type": "SceneMaster",
+    "Id": 40014201,
+    "EpisodeMasterId": 400142,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "アヤの完璧な計画",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 40014202,
+    "EpisodeMasterId": 400142,
+    "Types": "Adventure",
+    "Order": 2,
+    "IsAdult": true,
+    "Title": "アヤの完璧な計画",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
     "Id": 50000301,
     "EpisodeMasterId": 500003,
     "Types": "Adventure",
@@ -8427,6 +8447,26 @@
     "Order": 2,
     "IsAdult": true,
     "Title": "何故上手くいかないのだ！",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 50006201,
+    "EpisodeMasterId": 500062,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "あたしを焦がさないで",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 50006202,
+    "EpisodeMasterId": 500062,
+    "Types": "Still",
+    "Order": 2,
+    "IsAdult": true,
+    "Title": "あたしを焦がさないで",
     "AssetId": null
   },
   {
@@ -12627,6 +12667,46 @@
     "Order": 1,
     "IsAdult": false,
     "Title": "聖女の歌声",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61081001,
+    "EpisodeMasterId": 610420,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "押入れの中の秘密",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61081002,
+    "EpisodeMasterId": 610421,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "アヤの評価",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61081003,
+    "EpisodeMasterId": 610422,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "様子がおかしい？",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61081004,
+    "EpisodeMasterId": 610423,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "森の中での鍛錬",
     "AssetId": null
   },
   {

@@ -229,5 +229,19 @@
     "ChapterMasterId": 200042,
     "ItemMasterId": 130001,
     "RequiredItemQuantity": 1
+  },
+  {
+    "type": "ChapterActivateMaster",
+    "Id": 34,
+    "ChapterMasterId": 200043,
+    "ItemMasterId": 130001,
+    "RequiredItemQuantity": 1
+  },
+  {
+    "type": "ChapterActivateMaster",
+    "Id": 35,
+    "ChapterMasterId": 200044,
+    "ItemMasterId": 130001,
+    "RequiredItemQuantity": 1
   }
 ]

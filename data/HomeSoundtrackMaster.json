@@ -963,6 +963,32 @@
   },
   {
     "type": "HomeSoundtrackMaster",
+    "Id": 75,
+    "Name": "First and Last Serenade",
+    "Order": 75,
+    "LengthSeconds": 223,
+    "IsRequiredUnlock": false,
+    "AssetId": "50016",
+    "StartLoopPointSampleCounts": 0,
+    "EndLoopPointSampleCounts": 9828788,
+    "IsDefault": false,
+    "Vocal": "亜咲花"
+  },
+  {
+    "type": "HomeSoundtrackMaster",
+    "Id": 76,
+    "Name": "第2部1章_留学生用",
+    "Order": 76,
+    "LengthSeconds": 104,
+    "IsRequiredUnlock": true,
+    "AssetId": "10045",
+    "StartLoopPointSampleCounts": 268620,
+    "EndLoopPointSampleCounts": 4598436,
+    "IsDefault": false,
+    "Vocal": null
+  },
+  {
+    "type": "HomeSoundtrackMaster",
     "Id": 9001,
     "Name": "コラボ_大混乱",
     "Order": 9001,
