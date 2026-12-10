@@ -2322,5 +2322,19 @@
     "Order": 2,
     "MemoryMasterId": 30046,
     "SkillMasterId": 400059
+  },
+  {
+    "type": "MemorySkillMaster",
+    "Id": 300471,
+    "Order": 1,
+    "MemoryMasterId": 30047,
+    "SkillMasterId": 400294
+  },
+  {
+    "type": "MemorySkillMaster",
+    "Id": 300472,
+    "Order": 2,
+    "MemoryMasterId": 30047,
+    "SkillMasterId": 400295
   }
 ]
