@@ -5,7 +5,7 @@
     "UnlockFunctionMasterId": 1,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":40}",
-    "Description": "メインクエスト1章2節2-7クリアで解放"
+    "Description": "メインクエスト1部1章2節2-7クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -21,7 +21,7 @@
     "UnlockFunctionMasterId": 3,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":21}",
-    "Description": "メインクエスト1章1節1-13クリアで解放"
+    "Description": "メインクエスト1部1章1節1-13クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -29,7 +29,7 @@
     "UnlockFunctionMasterId": 4,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":85}",
-    "Description": "メインクエスト1章3節3-21クリアで解放"
+    "Description": "メインクエスト1部1章3節3-21クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -37,7 +37,7 @@
     "UnlockFunctionMasterId": 5,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":33}",
-    "Description": "メインクエスト1章1節1-25クリアで解放"
+    "Description": "メインクエスト1部1章1節1-25クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -53,7 +53,7 @@
     "UnlockFunctionMasterId": 7,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":59}",
-    "Description": "メインクエスト1章2節2-26クリアで解放"
+    "Description": "メインクエスト1部1章2節2-26クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -85,7 +85,7 @@
     "UnlockFunctionMasterId": 11,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":33}",
-    "Description": "メインクエスト1章1節1-25クリアで解放"
+    "Description": "メインクエスト1部1章1節1-25クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -93,7 +93,7 @@
     "UnlockFunctionMasterId": 12,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":19}",
-    "Description": "メインクエスト1章1節1-11クリアで解放"
+    "Description": "メインクエスト1部1章1節1-11クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -101,7 +101,7 @@
     "UnlockFunctionMasterId": 13,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":16}",
-    "Description": "メインクエスト1-8クリアでスキップ機能が解放されます"
+    "Description": "メインクエスト1部1章1節1-8クリアでスキップ機能が解放されます"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -109,7 +109,7 @@
     "UnlockFunctionMasterId": 14,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":45}",
-    "Description": "メインクエスト1章2節2-12クリアで解放"
+    "Description": "メインクエスト1部1章2節2-12クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -125,7 +125,7 @@
     "UnlockFunctionMasterId": 26,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":33}",
-    "Description": "メインクエスト1章1節1-25クリアで解放"
+    "Description": "メインクエスト1部1章1節1-25クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -133,7 +133,7 @@
     "UnlockFunctionMasterId": 27,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":64}",
-    "Description": "メインクエスト1章2節2-31クリアで解放"
+    "Description": "メインクエスト1部1章2節2-31クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -141,7 +141,7 @@
     "UnlockFunctionMasterId": 28,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":100}",
-    "Description": "メインクエスト1章3節3-36クリアで解放"
+    "Description": "メインクエスト1部1章3節3-36クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -149,7 +149,7 @@
     "UnlockFunctionMasterId": 29,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":136}",
-    "Description": "メインクエスト2章1節4-36クリアで解放"
+    "Description": "メインクエスト1部2章1節4-36クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -157,7 +157,7 @@
     "UnlockFunctionMasterId": 30,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":172}",
-    "Description": "メインクエスト2章2節5-36クリアで解放"
+    "Description": "メインクエスト1部2章2節5-36クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -165,7 +165,7 @@
     "UnlockFunctionMasterId": 31,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":209}",
-    "Description": "メインクエスト2章3節6-37クリアで解放"
+    "Description": "メインクエスト1部2章3節6-37クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -173,7 +173,7 @@
     "UnlockFunctionMasterId": 20,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":8}",
-    "Description": "メインクエスト序章0-8クリアで解放"
+    "Description": "メインクエスト1部序章0-8クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -181,7 +181,7 @@
     "UnlockFunctionMasterId": 32,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":10}",
-    "Description": "メインクエスト1-2クリアでバトル速度変更機能が解放されます"
+    "Description": "メインクエスト1部1章1節1-2クリアでバトル速度変更機能が解放されます"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -189,7 +189,7 @@
     "UnlockFunctionMasterId": 33,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":10}",
-    "Description": "メインクエスト1-2クリアでバトルカメラ変更機能が解放されます"
+    "Description": "メインクエスト1部1章1節1-2クリアでバトルカメラ変更機能が解放されます"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -197,7 +197,7 @@
     "UnlockFunctionMasterId": 34,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":12}",
-    "Description": "メインクエスト1-4クリアでコックピットカメラ機能が解放されます"
+    "Description": "メインクエスト1部1章1節1-4クリアでコックピットカメラ機能が解放されます"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -205,7 +205,7 @@
     "UnlockFunctionMasterId": 35,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":33}",
-    "Description": "メインクエスト1章1節1-25クリアで解放"
+    "Description": "メインクエスト1部1章1節1-25クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -213,7 +213,7 @@
     "UnlockFunctionMasterId": 36,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":209}",
-    "Description": "メインクエスト2章3節6-37クリアで解放"
+    "Description": "メインクエスト1部2章3節6-37クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",
@@ -229,7 +229,7 @@
     "UnlockFunctionMasterId": 38,
     "UnlockFunctionTriggerType": "ClearLocationNode",
     "Configuration": "{\"LocationId\":10001,\"Sequence\":209}",
-    "Description": "メインクエスト2章3節6-37クリアで解放"
+    "Description": "メインクエスト1部2章3節6-37クリアで解放"
   },
   {
     "type": "UnlockFunctionTriggerMaster",

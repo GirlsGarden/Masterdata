@@ -529,6 +529,18 @@
   },
   {
     "type": "TalkMaster",
+    "Id": 1163031,
+    "CallCharacterMasterId": 116303,
+    "Order": 116003,
+    "Title": "伝えたいこと",
+    "IsVideoTalk": false,
+    "CharacterMasterId": 116303,
+    "AffectionLevel": null,
+    "LocationNodeMasterId": null,
+    "EpisodeMasterId": 400143
+  },
+  {
+    "type": "TalkMaster",
     "Id": 1173011,
     "CallCharacterMasterId": 117301,
     "Order": 117001,

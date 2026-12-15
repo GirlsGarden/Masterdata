@@ -9,7 +9,7 @@
     "BannerAssetId": "1000",
     "BackgroundAssetType": "Adventure",
     "BackgroundAssetId": "15",
-    "ChapterGroupCategoryMasterId": null
+    "ChapterGroupCategoryMasterId": 1
   },
   {
     "type": "ChapterGroupMaster",
@@ -21,7 +21,7 @@
     "BannerAssetId": "1001",
     "BackgroundAssetType": "Memory",
     "BackgroundAssetId": "10001",
-    "ChapterGroupCategoryMasterId": null
+    "ChapterGroupCategoryMasterId": 1
   },
   {
     "type": "ChapterGroupMaster",
@@ -33,7 +33,7 @@
     "BannerAssetId": "1002",
     "BackgroundAssetType": "Adventure",
     "BackgroundAssetId": "100",
-    "ChapterGroupCategoryMasterId": null
+    "ChapterGroupCategoryMasterId": 1
   },
   {
     "type": "ChapterGroupMaster",
@@ -45,7 +45,7 @@
     "BannerAssetId": "1003",
     "BackgroundAssetType": "Adventure",
     "BackgroundAssetId": "160",
-    "ChapterGroupCategoryMasterId": null
+    "ChapterGroupCategoryMasterId": 1
   },
   {
     "type": "ChapterGroupMaster",
@@ -57,7 +57,7 @@
     "BannerAssetId": "1004",
     "BackgroundAssetType": "Adventure",
     "BackgroundAssetId": "450",
-    "ChapterGroupCategoryMasterId": null
+    "ChapterGroupCategoryMasterId": 1
   },
   {
     "type": "ChapterGroupMaster",
@@ -69,7 +69,7 @@
     "BannerAssetId": "1005",
     "BackgroundAssetType": "Adventure",
     "BackgroundAssetId": "530",
-    "ChapterGroupCategoryMasterId": null
+    "ChapterGroupCategoryMasterId": 1
   },
   {
     "type": "ChapterGroupMaster",
@@ -81,7 +81,7 @@
     "BannerAssetId": "1006",
     "BackgroundAssetType": "Adventure",
     "BackgroundAssetId": "630",
-    "ChapterGroupCategoryMasterId": null
+    "ChapterGroupCategoryMasterId": 1
   },
   {
     "type": "ChapterGroupMaster",
@@ -93,7 +93,7 @@
     "BannerAssetId": "1007",
     "BackgroundAssetType": "Adventure",
     "BackgroundAssetId": "765",
-    "ChapterGroupCategoryMasterId": null
+    "ChapterGroupCategoryMasterId": 1
   },
   {
     "type": "ChapterGroupMaster",
@@ -105,7 +105,7 @@
     "BannerAssetId": "1008",
     "BackgroundAssetType": "Adventure",
     "BackgroundAssetId": "820",
-    "ChapterGroupCategoryMasterId": null
+    "ChapterGroupCategoryMasterId": 1
   },
   {
     "type": "ChapterGroupMaster",
@@ -117,7 +117,7 @@
     "BannerAssetId": "1009",
     "BackgroundAssetType": "Memory",
     "BackgroundAssetId": "10028",
-    "ChapterGroupCategoryMasterId": null
+    "ChapterGroupCategoryMasterId": 1
   },
   {
     "type": "ChapterGroupMaster",
@@ -129,30 +129,30 @@
     "BannerAssetId": "1010",
     "BackgroundAssetType": "Adventure",
     "BackgroundAssetId": "1320",
-    "ChapterGroupCategoryMasterId": null
+    "ChapterGroupCategoryMasterId": 1
   },
   {
     "type": "ChapterGroupMaster",
     "Id": 1011,
-    "Title": "1部EP",
+    "Title": "EP",
     "SubTitle": "あなたの隣を歩けたら",
     "Description": "イザナミとの戦いが終わり、ようやく静かな\n時間が戻ってきた。だからこそ、俺は――\n俺の居場所を、ちゃんと見定めないといけない。",
     "Order": 12,
     "BannerAssetId": "1011",
     "BackgroundAssetType": "Adventure",
     "BackgroundAssetId": "1400",
-    "ChapterGroupCategoryMasterId": null
+    "ChapterGroupCategoryMasterId": 1
   },
   {
     "type": "ChapterGroupMaster",
     "Id": 1012,
     "Title": "1章",
-    "SubTitle": "サブタイトル",
-    "Description": "説明文",
-    "Order": 13,
+    "SubTitle": "渡海邂逅",
+    "Description": "海の向こう『陽だまり』の大陸から５人の少女\n『ステラマリス』がザルトゥーム島を訪れた。\nこの出会いは島に一体何をもたらすのか――",
+    "Order": 1,
     "BannerAssetId": "1012",
     "BackgroundAssetType": "Adventure",
     "BackgroundAssetId": "1430",
-    "ChapterGroupCategoryMasterId": null
+    "ChapterGroupCategoryMasterId": 2
   }
 ]

@@ -5021,6 +5021,86 @@
   },
   {
     "type": "SceneMaster",
+    "Id": 20230101,
+    "EpisodeMasterId": 202301,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "不穏な予告",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 20230201,
+    "EpisodeMasterId": 202302,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "クリスマス警戒特務班",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 20230301,
+    "EpisodeMasterId": 202303,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "試着会はドキドキで",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 20230401,
+    "EpisodeMasterId": 202304,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "解けない感情",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 20230501,
+    "EpisodeMasterId": 202305,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "聖夜に響くは",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 20230601,
+    "EpisodeMasterId": 202306,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "突発戦闘",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 20230701,
+    "EpisodeMasterId": 202307,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "ひとりはいやだ",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 20230801,
+    "EpisodeMasterId": 202308,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "クリぼっ■応援大作戦☆彡",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
     "Id": 30010101,
     "EpisodeMasterId": 300101,
     "Types": "Adventure",
@@ -7291,6 +7371,46 @@
   },
   {
     "type": "SceneMaster",
+    "Id": 40014301,
+    "EpisodeMasterId": 400143,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "心をほどいて",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 40014302,
+    "EpisodeMasterId": 400143,
+    "Types": "Adventure",
+    "Order": 2,
+    "IsAdult": true,
+    "Title": "心をほどいて",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 40014401,
+    "EpisodeMasterId": 400144,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "クリスマス攻防戦？",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 40014402,
+    "EpisodeMasterId": 400144,
+    "Types": "Adventure",
+    "Order": 2,
+    "IsAdult": true,
+    "Title": "クリスマス攻防戦？",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
     "Id": 50000301,
     "EpisodeMasterId": 500003,
     "Types": "Adventure",
@@ -8467,6 +8587,46 @@
     "Order": 2,
     "IsAdult": true,
     "Title": "あたしを焦がさないで",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 50006301,
+    "EpisodeMasterId": 500063,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "この歌はただひとりのために",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 50006302,
+    "EpisodeMasterId": 500063,
+    "Types": "Adventure",
+    "Order": 2,
+    "IsAdult": true,
+    "Title": "この歌はただひとりのために",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 50006401,
+    "EpisodeMasterId": 500064,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "聖夜にきらめく汗粒",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 50006402,
+    "EpisodeMasterId": 500064,
+    "Types": "Adventure",
+    "Order": 2,
+    "IsAdult": true,
+    "Title": "聖夜にきらめく汗粒",
     "AssetId": null
   },
   {
@@ -12707,6 +12867,46 @@
     "Order": 1,
     "IsAdult": false,
     "Title": "森の中での鍛錬",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61082001,
+    "EpisodeMasterId": 610424,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "予行練習中？",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61082002,
+    "EpisodeMasterId": 610425,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "特製ぽよぽよ雪見パフェ",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61082003,
+    "EpisodeMasterId": 610426,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "フルートのお願い",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61082004,
+    "EpisodeMasterId": 610427,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "配信者の意地",
     "AssetId": null
   },
   {

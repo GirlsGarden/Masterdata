@@ -621,6 +621,26 @@
   },
   {
     "type": "SnsTimelineMaster",
+    "Id": 100063,
+    "Type": "MainQuest",
+    "Order": 63,
+    "EventMasterId": null,
+    "CharacterMasterId": null,
+    "AffectionLevel": null,
+    "LocationNodeMasterId": 100011151
+  },
+  {
+    "type": "SnsTimelineMaster",
+    "Id": 100064,
+    "Type": "MainQuest",
+    "Order": 64,
+    "EventMasterId": null,
+    "CharacterMasterId": null,
+    "AffectionLevel": null,
+    "LocationNodeMasterId": 100011170
+  },
+  {
+    "type": "SnsTimelineMaster",
     "Id": 400001,
     "Type": "Character",
     "Order": 1,
@@ -4826,6 +4846,46 @@
     "Order": 421,
     "EventMasterId": null,
     "CharacterMasterId": 163301,
+    "AffectionLevel": 8,
+    "LocationNodeMasterId": null
+  },
+  {
+    "type": "SnsTimelineMaster",
+    "Id": 400422,
+    "Type": "Character",
+    "Order": 422,
+    "EventMasterId": null,
+    "CharacterMasterId": 116303,
+    "AffectionLevel": 2,
+    "LocationNodeMasterId": null
+  },
+  {
+    "type": "SnsTimelineMaster",
+    "Id": 400423,
+    "Type": "Character",
+    "Order": 423,
+    "EventMasterId": null,
+    "CharacterMasterId": 116303,
+    "AffectionLevel": 4,
+    "LocationNodeMasterId": null
+  },
+  {
+    "type": "SnsTimelineMaster",
+    "Id": 400424,
+    "Type": "Character",
+    "Order": 424,
+    "EventMasterId": null,
+    "CharacterMasterId": 116303,
+    "AffectionLevel": 6,
+    "LocationNodeMasterId": null
+  },
+  {
+    "type": "SnsTimelineMaster",
+    "Id": 400425,
+    "Type": "Character",
+    "Order": 425,
+    "EventMasterId": null,
+    "CharacterMasterId": 116303,
     "AffectionLevel": 8,
     "LocationNodeMasterId": null
   }

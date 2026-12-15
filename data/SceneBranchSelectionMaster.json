@@ -3353,6 +3353,38 @@
   },
   {
     "type": "SceneBranchSelectionMaster",
+    "Id": 20230311,
+    "SceneBranchMasterId": 2023031,
+    "Answer": "けしからん！",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 20230312,
+    "SceneBranchMasterId": 2023031,
+    "Answer": "しっかり見ておく",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 20230411,
+    "SceneBranchMasterId": 2023041,
+    "Answer": "見てない",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 20230412,
+    "SceneBranchMasterId": 2023041,
+    "Answer": "少ししか見てない",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
     "Id": 40000211,
     "SceneBranchMasterId": 4000021,
     "Answer": "気にするな",
@@ -5012,6 +5044,22 @@
     "Id": 40014212,
     "SceneBranchMasterId": 4001421,
     "Answer": "無駄のない型だったな",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 40014311,
+    "SceneBranchMasterId": 4001431,
+    "Answer": "謝らなくていい",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 40014312,
+    "SceneBranchMasterId": 4001431,
+    "Answer": "大丈夫か？",
     "IsSelectSuccess": null,
     "SceneBranchSelectAffectionMasterId": null
   },
@@ -12662,6 +12710,70 @@
     "Answer": "それはすまなかった",
     "IsSelectSuccess": false,
     "SceneBranchSelectAffectionMasterId": 1633012
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61235011,
+    "SceneBranchMasterId": 6123501,
+    "Answer": "可愛かったと伝える",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1163031
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61235012,
+    "SceneBranchMasterId": 6123501,
+    "Answer": "話を逸らす",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1163032
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61236011,
+    "SceneBranchMasterId": 6123601,
+    "Answer": "激カワだな",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1163031
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61236012,
+    "SceneBranchMasterId": 6123601,
+    "Answer": "ぽよカワだな",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1163032
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61237011,
+    "SceneBranchMasterId": 6123701,
+    "Answer": "全力で話を逸らす",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1163031
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61237012,
+    "SceneBranchMasterId": 6123701,
+    "Answer": "お願いについて聞いてみる",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1163032
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61238011,
+    "SceneBranchMasterId": 6123801,
+    "Answer": "温かいものを差し入れる",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1163031
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61238012,
+    "SceneBranchMasterId": 6123801,
+    "Answer": "運動で体を温める",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1163032
   },
   {
     "type": "SceneBranchSelectionMaster",

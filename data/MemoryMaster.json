@@ -668,6 +668,29 @@
   },
   {
     "type": "MemoryMaster",
+    "Id": 10034,
+    "Rarity": "Sr",
+    "Name": "この歌はただひとりのために",
+    "Description": "あっ、落ちちゃう……！　結び直さないと……",
+    "AssetId": "10039",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 1,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400300,
+        "IsTargetingFriendlyParty": false
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "type": "MemoryMaster",
     "Id": 20001,
     "Rarity": "Ssr",
     "Name": "ふたりきりの勉強会",
@@ -4005,6 +4028,76 @@
   },
   {
     "type": "MemoryMaster",
+    "Id": 20104,
+    "Rarity": "Ssr",
+    "Name": "心をほどいて",
+    "Description": "す、すみません……びっくり、しちゃって……\\nまさか引き留められるなんて、思わなかったので……",
+    "AssetId": "116303",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 116,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400296,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 7,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400297,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": true
+  },
+  {
+    "type": "MemoryMaster",
+    "Id": 20105,
+    "Rarity": "Ssr",
+    "Name": "クリスマス攻防戦？",
+    "Description": "ふぅ……髪、変じゃないよね？\\n服も大丈夫かな……",
+    "AssetId": "141302",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 141,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400298,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 141,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400299,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": false
+  },
+  {
+    "type": "MemoryMaster",
     "Id": 30001,
     "Rarity": "Ur",
     "Name": "Sirius Sugar",
@@ -5274,5 +5367,15 @@
       }
     ],
     "IsReleased": true
+  },
+  {
+    "type": "MemoryMaster",
+    "Id": 30048,
+    "Rarity": "Ur",
+    "Name": "聖夜にきらめく汗粒",
+    "Description": "あの拍手と大歓声、聞きましたか！？\\nそれに子ども達の笑顔……私達、無事にやりとげられたんですね！",
+    "AssetId": "30047",
+    "Highlights": null,
+    "IsReleased": false
   }
 ]

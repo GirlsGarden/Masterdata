@@ -604,6 +604,15 @@
   },
   {
     "type": "SnsAccountMaster",
+    "Id": 116303,
+    "Type": "Character",
+    "DisplayName": "フルート・メルヴィル「#聖夜のアゲぽよサンタギャル」",
+    "Name": "@Flute_M",
+    "AssetId": "116303",
+    "CharacterMasterId": 116303
+  },
+  {
+    "type": "SnsAccountMaster",
     "Id": 117301,
     "Type": "Character",
     "DisplayName": "エヴィ・レーナルト「省エネ主義の天才ハッカ―」",
@@ -663,6 +672,15 @@
     "DisplayName": "シエナ・クラーク",
     "Name": "@Sienna_C",
     "AssetId": "118002c",
+    "CharacterMasterId": null
+  },
+  {
+    "type": "SnsAccountMaster",
+    "Id": 118304,
+    "Type": "Character",
+    "DisplayName": "シエナ・クラーク",
+    "Name": "@Sienna_C",
+    "AssetId": "118003c",
     "CharacterMasterId": null
   },
   {

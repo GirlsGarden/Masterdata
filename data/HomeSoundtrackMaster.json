@@ -989,6 +989,32 @@
   },
   {
     "type": "HomeSoundtrackMaster",
+    "Id": 77,
+    "Name": "Twinklight Snow",
+    "Order": 77,
+    "LengthSeconds": 189,
+    "IsRequiredUnlock": true,
+    "AssetId": "10046",
+    "StartLoopPointSampleCounts": 347008,
+    "EndLoopPointSampleCounts": 8328388,
+    "IsDefault": false,
+    "Vocal": null
+  },
+  {
+    "type": "HomeSoundtrackMaster",
+    "Id": 78,
+    "Name": "Snowy, Glowy Night",
+    "Order": 78,
+    "LengthSeconds": 166,
+    "IsRequiredUnlock": true,
+    "AssetId": "20023",
+    "StartLoopPointSampleCounts": 662652,
+    "EndLoopPointSampleCounts": 7299096,
+    "IsDefault": false,
+    "Vocal": null
+  },
+  {
+    "type": "HomeSoundtrackMaster",
     "Id": 9001,
     "Name": "コラボ_大混乱",
     "Order": 9001,

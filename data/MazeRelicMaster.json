@@ -3396,6 +3396,22 @@
   },
   {
     "type": "MazeRelicMaster",
+    "Id": 8016,
+    "Names": {
+      "Sr": "シールドフォース"
+    },
+    "Descriptions": {
+      "R": "装甲を厚く強化する、戦闘開始時に防御力を\u003ccolor=#ff701a\u003e5%アップ\u003c/color\u003eする。",
+      "Sr": "装甲を厚く強化する、戦闘開始時に防御力を\u003ccolor=#ff701a\u003e28%アップ\u003c/color\u003eする。"
+    },
+    "AssetIds": {
+      "R": "8016"
+    },
+    "Rarity": "R",
+    "MaxRarity": "Sr"
+  },
+  {
+    "type": "MazeRelicMaster",
     "Id": 9000,
     "Names": {
       "Lr": "ピンクマカローン"

@@ -8344,7 +8344,7 @@
       }
     ],
     "SkillLevelPatternMasterId": 24,
-    "DisplaySkillPowerTagName": "威力",
+    "DisplaySkillPowerTagName": null,
     "DisplayAttacksCountTagName": null,
     "DisplayTargetType": "SelfAndFriends",
     "DisplayTargetRange": "OnePawn",
@@ -11332,6 +11332,288 @@
     "DisplayAttacksCountTagName": "2",
     "DisplayTargetType": "Enemies",
     "DisplayTargetRange": "Column",
+    "DisplayTargetPriority": null,
+    "DisplaySkillEffects": "None",
+    "DisplaySkillRangeTargets": "None",
+    "DisplaySkillTypeTargets": "None",
+    "DisplaySkillAttributeTargets": "None",
+    "DisplaySkillRoleTargets": "None",
+    "DisplaySkillOtherTargets": "None"
+  },
+  {
+    "type": "SkillMaster",
+    "Id": 110095,
+    "Name": "#豪華ケーキを食べてみた♪",
+    "Type": "Extra",
+    "Kind": "Attack",
+    "AdditionalKinds": [
+      {
+        "type": "AdditionalSkillKind",
+        "Level": 1,
+        "Value": [
+          "Attack",
+          "Support",
+          "Interference"
+        ]
+      }
+    ],
+    "ResourceCost": 8,
+    "CoolTime": null,
+    "Features": "None",
+    "DefaultMaxLevel": 10,
+    "CoolTimeUpdateTiming": null,
+    "DescriptionTemplates": [
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 1,
+        "Template": "敵味方全体からランダムに5回抽選を行う。20%の確率で味方が選択される。\n敵が抽選された場合、1回の抽選につき威力{威力}で1回EN攻撃し、1つ「サゲぽよ」を付与する。「サゲぽよ」は1つにつきHP回復量を20%減少させ、得られるEXゲージを-20%させる（重複可）。対象の所持する「サゲぽよ」が5つ以上になった場合、「サゲぽよ」を全て解除して対象に1行動の気絶を付与する。\n味方が抽選された場合、1回の抽選につき威力{威力2}で1回EN攻撃し、自身に1つ「アゲぽよ」を付与する。\n自身が「アゲぽよ」状態の場合、このスキル内でのみ「アゲぽよ」1つにつき攻撃力を5%上昇させて攻撃を行う（5つまで・重複可）"
+      }
+    ],
+    "TemplateTags": [
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "威力",
+        "InterpolationMode": "Linear",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 50
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 53.11
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 59.33
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 62.44
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 68.66
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 71.77
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 78
+          }
+        ]
+      },
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "威力2",
+        "InterpolationMode": "Linear",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 50
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 53.11
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 59.33
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 62.44
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 68.66
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 71.77
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 78
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 50
+          }
+        ]
+      }
+    ],
+    "SkillLevelPatternMasterId": 21,
+    "DisplaySkillPowerTagName": "威力",
+    "DisplayAttacksCountTagName": "1",
+    "DisplayTargetType": "SelfAndFriendsAndEnemies",
+    "DisplayTargetRange": "AllPawns",
+    "DisplayTargetPriority": null,
+    "DisplaySkillEffects": "None",
+    "DisplaySkillRangeTargets": "None",
+    "DisplaySkillTypeTargets": "None",
+    "DisplaySkillAttributeTargets": "None",
+    "DisplaySkillRoleTargets": "None",
+    "DisplaySkillOtherTargets": "None"
+  },
+  {
+    "type": "SkillMaster",
+    "Id": 110096,
+    "Name": "ちゅー、なんてね♡",
+    "Type": "Extra",
+    "Kind": "Attack",
+    "AdditionalKinds": [
+      {
+        "type": "AdditionalSkillKind",
+        "Level": 1,
+        "Value": [
+          "Attack",
+          "Interference"
+        ]
+      }
+    ],
+    "ResourceCost": 6,
+    "CoolTime": null,
+    "Features": "None",
+    "DefaultMaxLevel": 10,
+    "CoolTimeUpdateTiming": null,
+    "DescriptionTemplates": [
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 1,
+        "Template": "敵単体に威力{威力}で攻撃し、行動速度を{spd}低下させる（重複可）。\n自身が「プレゼント」状態の場合、「プレゼント」を1つ消費して威力{威力2}の追加攻撃を行う（3つまで）。\n対象がシールドを所持している場合、このスキル内での威力を20%上昇させて攻撃する"
+      }
+    ],
+    "TemplateTags": [
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "威力",
+        "InterpolationMode": "Linear",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 100
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 106.22
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 118.66
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 124.88
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 137.33
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 143.55
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 156
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 212
+          }
+        ]
+      },
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "威力2",
+        "InterpolationMode": "Linear",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 50
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 53.11
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 59.33
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 62.44
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 68.66
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 71.77
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 78
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 106
+          }
+        ]
+      },
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "spd",
+        "InterpolationMode": "Fixed",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 30
+          }
+        ]
+      }
+    ],
+    "SkillLevelPatternMasterId": 24,
+    "DisplaySkillPowerTagName": "威力",
+    "DisplayAttacksCountTagName": "1",
+    "DisplayTargetType": "Enemies",
+    "DisplayTargetRange": "OnePawn",
     "DisplayTargetPriority": null,
     "DisplaySkillEffects": "None",
     "DisplaySkillRangeTargets": "None",
@@ -33948,6 +34230,435 @@
   },
   {
     "type": "SkillMaster",
+    "Id": 120201,
+    "Name": "パリピなサプライズ！",
+    "Type": "Active",
+    "Kind": "Attack",
+    "AdditionalKinds": [
+      {
+        "type": "AdditionalSkillKind",
+        "Level": 1,
+        "Value": [
+          "Attack",
+          "Support",
+          "Recovery"
+        ]
+      }
+    ],
+    "ResourceCost": 2,
+    "CoolTime": null,
+    "Features": "None",
+    "DefaultMaxLevel": 10,
+    "CoolTimeUpdateTiming": null,
+    "DescriptionTemplates": [
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 1,
+        "Template": "前列優先で敵横一列に対象の最大HP×30%のダメージを与えるEN攻撃を行い、与えたダメージの40%分自身のHPを回復する。攻撃によるダメージは自身の攻撃力×{atk}%を上限とする。\n自身が後列に編成されている場合、さらに味方前衛に対して対象の最大HP×{dmg}%のダメージを与えるEN攻撃を行い、2行動の間、行動時に最大HP×12.5%を継続回復する効果を付与する。攻撃によるダメージは自身の攻撃力×15%を上限とする"
+      },
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 11,
+        "Template": "前列優先で敵横一列に対象の最大HP×30%のダメージを与えるEN攻撃を行い、与えたダメージの40%分自身のHPを回復する。攻撃によるダメージは自身の攻撃力×{atk}%を上限とする。\n自身が後列に編成されている場合、さらに味方前衛に対して対象の最大HP×{dmg}%のダメージを与えるEN攻撃を行い、2行動の間、行動時に最大HP×12.5%を継続回復する効果を付与して、自身のEXゲージを自身が攻撃した味方1体につき1加算する。攻撃によるダメージは自身の攻撃力×15%を上限とする"
+      }
+    ],
+    "TemplateTags": [
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "atk",
+        "InterpolationMode": "Linear",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 65
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 66.66
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 69.98
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 71.64
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 74.96
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 76.62
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 80
+          }
+        ]
+      },
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "dmg",
+        "InterpolationMode": "Linear",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 20
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 20
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 12.5
+          }
+        ]
+      }
+    ],
+    "SkillLevelPatternMasterId": 11,
+    "DisplaySkillPowerTagName": null,
+    "DisplayAttacksCountTagName": "1",
+    "DisplayTargetType": "Enemies",
+    "DisplayTargetRange": "Line",
+    "DisplayTargetPriority": "FrontLine",
+    "DisplaySkillEffects": "None",
+    "DisplaySkillRangeTargets": "None",
+    "DisplaySkillTypeTargets": "None",
+    "DisplaySkillAttributeTargets": "None",
+    "DisplaySkillRoleTargets": "None",
+    "DisplaySkillOtherTargets": "None"
+  },
+  {
+    "type": "SkillMaster",
+    "Id": 120202,
+    "Name": "聖夜の取り締まりだよ～",
+    "Type": "Active",
+    "Kind": "Attack",
+    "AdditionalKinds": [
+      {
+        "type": "AdditionalSkillKind",
+        "Level": 1,
+        "Value": [
+          "Attack",
+          "Interference"
+        ]
+      }
+    ],
+    "ResourceCost": 1,
+    "CoolTime": 1,
+    "Features": "None",
+    "DefaultMaxLevel": 10,
+    "CoolTimeUpdateTiming": "ManeuverEnd",
+    "DescriptionTemplates": [
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 1,
+        "Template": "敵単体に威力{威力}で4ヒット攻撃し、1行動の間防御力を{def}%低下させる（重複可）。\n自身が「プレゼント」状態の場合、「プレゼント」を1つ消費して威力{威力2}の追加攻撃を行う（2つまで）"
+      }
+    ],
+    "TemplateTags": [
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "def",
+        "InterpolationMode": "Linear",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 10
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 11.1
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 13.3
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 14.4
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 16.6
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 17.7
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 20
+          }
+        ]
+      },
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "威力",
+        "InterpolationMode": "Linear",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 35
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 37.17
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 41.53
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 43.71
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 48.06
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 50.24
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 54.6
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 74.2
+          }
+        ]
+      },
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "威力2",
+        "InterpolationMode": "Linear",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 20
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 21.24
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 23.73
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 24.97
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 27.46
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 28.71
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 31.2
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 42.4
+          }
+        ]
+      }
+    ],
+    "SkillLevelPatternMasterId": 14,
+    "DisplaySkillPowerTagName": "威力",
+    "DisplayAttacksCountTagName": "4",
+    "DisplayTargetType": "Enemies",
+    "DisplayTargetRange": "OnePawn",
+    "DisplayTargetPriority": null,
+    "DisplaySkillEffects": "None",
+    "DisplaySkillRangeTargets": "None",
+    "DisplaySkillTypeTargets": "None",
+    "DisplaySkillAttributeTargets": "None",
+    "DisplaySkillRoleTargets": "None",
+    "DisplaySkillOtherTargets": "None"
+  },
+  {
+    "type": "SkillMaster",
+    "Id": 120203,
+    "Name": "プレゼント・ストライク",
+    "Type": "Active",
+    "Kind": "Attack",
+    "AdditionalKinds": [
+      {
+        "type": "AdditionalSkillKind",
+        "Level": 1,
+        "Value": [
+          "Attack",
+          "Interference"
+        ]
+      }
+    ],
+    "ResourceCost": 1,
+    "CoolTime": null,
+    "Features": "None",
+    "DefaultMaxLevel": 10,
+    "CoolTimeUpdateTiming": null,
+    "DescriptionTemplates": [
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 1,
+        "Template": "敵単体に威力{威力}で攻撃する。\n自身が「プレゼント」状態の場合、「プレゼント」を1つ消費して威力{威力2}の追加攻撃を行う（2つまで）"
+      }
+    ],
+    "TemplateTags": [
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "威力",
+        "InterpolationMode": "Linear",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 100
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 106.22
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 118.66
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 124.88
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 137.33
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 143.55
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 156
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 212
+          }
+        ]
+      },
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "威力2",
+        "InterpolationMode": "Linear",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 35
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 37.17
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 41.53
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 43.71
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 48.06
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 50.24
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 54.6
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 74.2
+          }
+        ]
+      }
+    ],
+    "SkillLevelPatternMasterId": 14,
+    "DisplaySkillPowerTagName": "威力",
+    "DisplayAttacksCountTagName": "1",
+    "DisplayTargetType": "Enemies",
+    "DisplayTargetRange": "OnePawn",
+    "DisplayTargetPriority": null,
+    "DisplaySkillEffects": "None",
+    "DisplaySkillRangeTargets": "None",
+    "DisplaySkillTypeTargets": "None",
+    "DisplaySkillAttributeTargets": "None",
+    "DisplaySkillRoleTargets": "None",
+    "DisplaySkillOtherTargets": "None"
+  },
+  {
+    "type": "SkillMaster",
     "Id": 130001,
     "Name": "メディックショット",
     "Type": "Passive",
@@ -56290,6 +57001,455 @@
   },
   {
     "type": "SkillMaster",
+    "Id": 130209,
+    "Name": "スノー・アーカイブ",
+    "Type": "Passive",
+    "Kind": "Attack",
+    "AdditionalKinds": [
+      {
+        "type": "AdditionalSkillKind",
+        "Level": 1,
+        "Value": [
+          "Attack"
+        ]
+      }
+    ],
+    "ResourceCost": 2,
+    "CoolTime": 99,
+    "Features": "None",
+    "DefaultMaxLevel": 10,
+    "CoolTimeUpdateTiming": "TurnEnd",
+    "DescriptionTemplates": [
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 1,
+        "Template": "敵または自身を除く味方のHPが15%以下になった際に発動。\n対象が敵だった場合、対象の敵を含めた敵3体に対し威力{威力}でEN攻撃する。対象の敵が倒されていた場合は敵3体に攻撃を行う。\n対象が味方だった場合、敵3体に対し威力{威力}でEN攻撃するが、対象の味方にも威力{威力}でEN攻撃する\nこのスキルは「＃クリぼっち集まれ～！」と同タイミングでは発動しない"
+      }
+    ],
+    "TemplateTags": [
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "威力",
+        "InterpolationMode": "Linear",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 90
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 95.6
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 106.8
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 112.4
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 123.6
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 129.19
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 140.4
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 190.8
+          }
+        ]
+      }
+    ],
+    "SkillLevelPatternMasterId": 11,
+    "DisplaySkillPowerTagName": "威力",
+    "DisplayAttacksCountTagName": "1",
+    "DisplayTargetType": "Enemies",
+    "DisplayTargetRange": "OnePawn",
+    "DisplayTargetPriority": null,
+    "DisplaySkillEffects": "None",
+    "DisplaySkillRangeTargets": "None",
+    "DisplaySkillTypeTargets": "None",
+    "DisplaySkillAttributeTargets": "None",
+    "DisplaySkillRoleTargets": "None",
+    "DisplaySkillOtherTargets": "None"
+  },
+  {
+    "type": "SkillMaster",
+    "Id": 130210,
+    "Name": "ぽよなサンタの贈り物",
+    "Type": "Passive",
+    "Kind": "Interference",
+    "AdditionalKinds": [
+      {
+        "type": "AdditionalSkillKind",
+        "Level": 1,
+        "Value": [
+          "Support",
+          "Interference"
+        ]
+      }
+    ],
+    "ResourceCost": 1,
+    "CoolTime": null,
+    "Features": "None",
+    "DefaultMaxLevel": 10,
+    "CoolTimeUpdateTiming": null,
+    "DescriptionTemplates": [
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 1,
+        "Template": "自身がEXスキルを使用するたびに発動。「サゲぽよ」状態の敵全体に対し、1行動の間行動時に攻撃力×{dmg}%の継続ENダメージを与えるデバフを付与する。\n加えて自身に「アゲぽよ」を1つ付与する"
+      }
+    ],
+    "TemplateTags": [
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "dmg",
+        "InterpolationMode": "Linear",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 10
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 10.26
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 10.78
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 11.04
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 11.56
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 11.82
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 12.5
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 15
+          }
+        ]
+      }
+    ],
+    "SkillLevelPatternMasterId": 11,
+    "DisplaySkillPowerTagName": null,
+    "DisplayAttacksCountTagName": null,
+    "DisplayTargetType": "Enemies",
+    "DisplayTargetRange": "AllPawns",
+    "DisplayTargetPriority": null,
+    "DisplaySkillEffects": "None",
+    "DisplaySkillRangeTargets": "None",
+    "DisplaySkillTypeTargets": "None",
+    "DisplaySkillAttributeTargets": "None",
+    "DisplaySkillRoleTargets": "None",
+    "DisplaySkillOtherTargets": "None"
+  },
+  {
+    "type": "SkillMaster",
+    "Id": 130211,
+    "Name": "＃クリぼっち集まれ～！",
+    "Type": "Passive",
+    "Kind": "Support",
+    "AdditionalKinds": [
+      {
+        "type": "AdditionalSkillKind",
+        "Level": 1,
+        "Value": [
+          "Support",
+          "Interference"
+        ]
+      }
+    ],
+    "ResourceCost": 1,
+    "CoolTime": null,
+    "Features": "ExecutedOncePerBattle",
+    "DefaultMaxLevel": 10,
+    "CoolTimeUpdateTiming": null,
+    "DescriptionTemplates": [
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 1,
+        "Template": "他の味方が倒された際に発動。味方全体に1行動の間、行動時に最大HP×{cure}%を継続回復する効果を付与し、敵全体に「サゲぽよ」を1つずつ付与する。\nさらに「スノー・アーカイブ」のクールタイムを解除する。\nこのスキルは戦闘中に一度しか発動しない"
+      }
+    ],
+    "TemplateTags": [
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "cure",
+        "InterpolationMode": "Linear",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 12.5
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 12.9
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 13.7
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 14.1
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 14.9
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 15.3
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 16.25
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 20
+          }
+        ]
+      }
+    ],
+    "SkillLevelPatternMasterId": 11,
+    "DisplaySkillPowerTagName": null,
+    "DisplayAttacksCountTagName": null,
+    "DisplayTargetType": "SelfAndFriends",
+    "DisplayTargetRange": "AllPawns",
+    "DisplayTargetPriority": null,
+    "DisplaySkillEffects": "None",
+    "DisplaySkillRangeTargets": "None",
+    "DisplaySkillTypeTargets": "None",
+    "DisplaySkillAttributeTargets": "None",
+    "DisplaySkillRoleTargets": "None",
+    "DisplaySkillOtherTargets": "None"
+  },
+  {
+    "type": "SkillMaster",
+    "Id": 130212,
+    "Name": "悪い子はプレゼント没収～",
+    "Type": "Passive",
+    "Kind": "Recovery",
+    "AdditionalKinds": [
+      {
+        "type": "AdditionalSkillKind",
+        "Level": 1,
+        "Value": [
+          "Support",
+          "Recovery"
+        ]
+      }
+    ],
+    "ResourceCost": 1,
+    "CoolTime": null,
+    "Features": "None",
+    "DefaultMaxLevel": 10,
+    "CoolTimeUpdateTiming": null,
+    "DescriptionTemplates": [
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 1,
+        "Template": "自身が敵から攻撃を受けた直後に発動。自身のHPを威力{威力}で回復し、自身に対し「プレゼント」を1つ付与する。\n自身が「サンタコス」状態の場合、PPを1加算する"
+      }
+    ],
+    "TemplateTags": [
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "威力",
+        "InterpolationMode": "Linear",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 20
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 21
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 23
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 24
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 26
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 27
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 30
+          }
+        ]
+      }
+    ],
+    "SkillLevelPatternMasterId": 14,
+    "DisplaySkillPowerTagName": null,
+    "DisplayAttacksCountTagName": null,
+    "DisplayTargetType": "Self",
+    "DisplayTargetRange": "OnePawn",
+    "DisplayTargetPriority": null,
+    "DisplaySkillEffects": "None",
+    "DisplaySkillRangeTargets": "None",
+    "DisplaySkillTypeTargets": "None",
+    "DisplaySkillAttributeTargets": "None",
+    "DisplaySkillRoleTargets": "None",
+    "DisplaySkillOtherTargets": "None"
+  },
+  {
+    "type": "SkillMaster",
+    "Id": 130213,
+    "Name": "ここでサンタが登場～♪",
+    "Type": "Passive",
+    "Kind": "Recovery",
+    "AdditionalKinds": [
+      {
+        "type": "AdditionalSkillKind",
+        "Level": 1,
+        "Value": [
+          "Support",
+          "Recovery"
+        ]
+      }
+    ],
+    "ResourceCost": 2,
+    "CoolTime": null,
+    "Features": "None",
+    "DefaultMaxLevel": 10,
+    "CoolTimeUpdateTiming": null,
+    "DescriptionTemplates": [
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 1,
+        "Template": "ターン開始時に発動。自身の「プレゼント」1つにつき最大HP×5%分HPを回復し（5つまで）、「プレゼント」を全て解除する。\nさらに自身が前列に編成されていた場合、2スキル分の誘引を付与する。さらに被ダメージを{dmg}%、自身がパッシブスキルの使用で得られるEXゲージを-100%させ、「サンタコス」を付与する。各効果は解除不可だが、挑発と同時に消滅する。\n自身が後列に編成されていた場合、「プレゼント」を3つ付与する"
+      },
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 15,
+        "Template": "ターン開始時に発動。自身の「プレゼント」1つにつき最大HP×5%分HPを回復し（5つまで）、「プレゼント」を全て解除する。\nさらに自身が前列に編成されていた場合、2スキル分の誘引を付与する。さらに被ダメージを{dmg}%減少させ、自身がパッシブスキルの使用で得られるEXゲージを-100%させ、「サンタコス」を付与する。各効果は解除不可だが、挑発と同時に消滅する。\n自身が後列に編成されていた場合、「プレゼント」を4つ付与する"
+      }
+    ],
+    "TemplateTags": [
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "dmg",
+        "InterpolationMode": "Linear",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 30
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 31.1
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 33.3
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 34.39
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 36.6
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 37.69
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 40
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 50
+          }
+        ]
+      }
+    ],
+    "SkillLevelPatternMasterId": 14,
+    "DisplaySkillPowerTagName": null,
+    "DisplayAttacksCountTagName": null,
+    "DisplayTargetType": "Self",
+    "DisplayTargetRange": "OnePawn",
+    "DisplayTargetPriority": null,
+    "DisplaySkillEffects": "None",
+    "DisplaySkillRangeTargets": "None",
+    "DisplaySkillTypeTargets": "None",
+    "DisplaySkillAttributeTargets": "None",
+    "DisplaySkillRoleTargets": "None",
+    "DisplaySkillOtherTargets": "None"
+  },
+  {
+    "type": "SkillMaster",
     "Id": 200000,
     "Name": "リブート",
     "Type": "Active",
@@ -67049,7 +68209,7 @@
       }
     ],
     "SkillLevelPatternMasterId": 24,
-    "DisplaySkillPowerTagName": "威力",
+    "DisplaySkillPowerTagName": null,
     "DisplayAttacksCountTagName": null,
     "DisplayTargetType": "Self",
     "DisplayTargetRange": null,
@@ -67414,7 +68574,7 @@
       }
     ],
     "SkillLevelPatternMasterId": 24,
-    "DisplaySkillPowerTagName": "威力",
+    "DisplaySkillPowerTagName": null,
     "DisplayAttacksCountTagName": null,
     "DisplayTargetType": "SelfAndFriends",
     "DisplayTargetRange": "OnePawn",
@@ -116727,12 +117887,47 @@
       {
         "type": "SkillTemplateTag",
         "TagName": "威力",
-        "InterpolationMode": "Fixed",
+        "InterpolationMode": "Linear",
         "Values": [
           {
             "type": "TagValue",
             "Level": 1,
             "Value": 20
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 21.24
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 23.73
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 24.97
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 27.46
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 28.71
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 31.2
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 42.4
           }
         ]
       }
@@ -116782,12 +117977,22 @@
       {
         "type": "SkillTemplateTag",
         "TagName": "威力",
-        "InterpolationMode": "Fixed",
+        "InterpolationMode": "Linear",
         "Values": [
           {
             "type": "TagValue",
             "Level": 1,
             "Value": 100
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 156
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 212
           }
         ]
       }
@@ -116837,12 +118042,22 @@
       {
         "type": "SkillTemplateTag",
         "TagName": "威力",
-        "InterpolationMode": "Fixed",
+        "InterpolationMode": "Linear",
         "Values": [
           {
             "type": "TagValue",
             "Level": 1,
             "Value": 100
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 156
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 212
           }
         ]
       }
@@ -159042,10 +160257,33 @@
       {
         "type": "SkillDescriptionTemplate",
         "Level": 1,
-        "Template": "自身がアクティブスキルで攻撃した後に発動。自分のHPが50%以上の場合1行動の間自身の威力を10上昇させ、50%未満の場合最大HP×30%のシールドを付与する。シールドは1回攻撃を受けると消滅する"
+        "Template": "自身がアクティブスキルで攻撃した後に発動。自分のHPが50%以上の場合1行動の間自身の威力を10上昇させ、50%未満の場合最大HP×{buff}%のシールドを付与する。シールドは1回攻撃を受けると消滅する"
       }
     ],
-    "TemplateTags": null,
+    "TemplateTags": [
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "buff",
+        "InterpolationMode": "Linear",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 30
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 45
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 60
+          }
+        ]
+      }
+    ],
     "SkillLevelPatternMasterId": 14,
     "DisplaySkillPowerTagName": null,
     "DisplayAttacksCountTagName": null,
@@ -159091,12 +160329,47 @@
       {
         "type": "SkillTemplateTag",
         "TagName": "威力",
-        "InterpolationMode": "Fixed",
+        "InterpolationMode": "Linear",
         "Values": [
           {
             "type": "TagValue",
             "Level": 1,
             "Value": 120
+          },
+          {
+            "type": "TagValue",
+            "Level": 3,
+            "Value": 127.46
+          },
+          {
+            "type": "TagValue",
+            "Level": 4,
+            "Value": 142.4
+          },
+          {
+            "type": "TagValue",
+            "Level": 6,
+            "Value": 149.86
+          },
+          {
+            "type": "TagValue",
+            "Level": 7,
+            "Value": 164.8
+          },
+          {
+            "type": "TagValue",
+            "Level": 9,
+            "Value": 172.26
+          },
+          {
+            "type": "TagValue",
+            "Level": 10,
+            "Value": 187.2
+          },
+          {
+            "type": "TagValue",
+            "Level": 15,
+            "Value": 254.4
           }
         ]
       }
@@ -169995,6 +171268,47 @@
         "type": "SkillDescriptionTemplate",
         "Level": 1,
         "Template": "戦闘開始時、味方全員に2行動分の\u003ccolor=#ff701a\u003e暗闇無効\u003c/color\u003eを付与する。"
+      }
+    ],
+    "TemplateTags": null,
+    "SkillLevelPatternMasterId": 11,
+    "DisplaySkillPowerTagName": null,
+    "DisplayAttacksCountTagName": null,
+    "DisplayTargetType": null,
+    "DisplayTargetRange": null,
+    "DisplayTargetPriority": null,
+    "DisplaySkillEffects": "None",
+    "DisplaySkillRangeTargets": "None",
+    "DisplaySkillTypeTargets": "None",
+    "DisplaySkillAttributeTargets": "None",
+    "DisplaySkillRoleTargets": "None",
+    "DisplaySkillOtherTargets": "None"
+  },
+  {
+    "type": "SkillMaster",
+    "Id": 300249,
+    "Name": "シールドフォース",
+    "Type": "Passive",
+    "Kind": "Support",
+    "AdditionalKinds": [
+      {
+        "type": "AdditionalSkillKind",
+        "Level": 1,
+        "Value": [
+          "Attack"
+        ]
+      }
+    ],
+    "ResourceCost": 0,
+    "CoolTime": null,
+    "Features": "None",
+    "DefaultMaxLevel": 1,
+    "CoolTimeUpdateTiming": null,
+    "DescriptionTemplates": [
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 1,
+        "Template": "戦闘開始時、防御力を＋5%する。"
       }
     ],
     "TemplateTags": null,
@@ -183319,6 +184633,279 @@
     "DisplayTargetPriority": null,
     "DisplaySkillEffects": "StatusAttack",
     "DisplaySkillRangeTargets": "FrontLine",
+    "DisplaySkillTypeTargets": "None",
+    "DisplaySkillAttributeTargets": "None",
+    "DisplaySkillRoleTargets": "None",
+    "DisplaySkillOtherTargets": "None"
+  },
+  {
+    "type": "SkillMaster",
+    "Id": 400296,
+    "Name": "攻撃上昇【フルート】",
+    "Type": "Passive",
+    "Kind": "Support",
+    "AdditionalKinds": [
+      {
+        "type": "AdditionalSkillKind",
+        "Level": 1,
+        "Value": [
+          "Support"
+        ]
+      }
+    ],
+    "ResourceCost": 0,
+    "CoolTime": null,
+    "Features": "None",
+    "DefaultMaxLevel": 1,
+    "CoolTimeUpdateTiming": null,
+    "DescriptionTemplates": [
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 1,
+        "Template": "戦闘開始時に発動。フルート・メルヴィルの攻撃力を{atk}上昇させる。"
+      }
+    ],
+    "TemplateTags": [
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "atk",
+        "InterpolationMode": "Fixed",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 1000
+          }
+        ]
+      }
+    ],
+    "SkillLevelPatternMasterId": 11,
+    "DisplaySkillPowerTagName": null,
+    "DisplayAttacksCountTagName": null,
+    "DisplayTargetType": "SelfAndFriends",
+    "DisplayTargetRange": null,
+    "DisplayTargetPriority": null,
+    "DisplaySkillEffects": "StatusAttack",
+    "DisplaySkillRangeTargets": "None",
+    "DisplaySkillTypeTargets": "None",
+    "DisplaySkillAttributeTargets": "None",
+    "DisplaySkillRoleTargets": "None",
+    "DisplaySkillOtherTargets": "BaseCharacter"
+  },
+  {
+    "type": "SkillMaster",
+    "Id": 400297,
+    "Name": "防御上昇【前衛】",
+    "Type": "Passive",
+    "Kind": "Support",
+    "AdditionalKinds": [
+      {
+        "type": "AdditionalSkillKind",
+        "Level": 1,
+        "Value": [
+          "Support"
+        ]
+      }
+    ],
+    "ResourceCost": 0,
+    "CoolTime": null,
+    "Features": "None",
+    "DefaultMaxLevel": 1,
+    "CoolTimeUpdateTiming": null,
+    "DescriptionTemplates": [
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 1,
+        "Template": "戦闘開始時に発動。味方前衛の防御力を{def}上昇させる。"
+      }
+    ],
+    "TemplateTags": [
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "def",
+        "InterpolationMode": "Fixed",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 140
+          }
+        ]
+      }
+    ],
+    "SkillLevelPatternMasterId": 11,
+    "DisplaySkillPowerTagName": null,
+    "DisplayAttacksCountTagName": null,
+    "DisplayTargetType": "SelfAndFriends",
+    "DisplayTargetRange": null,
+    "DisplayTargetPriority": null,
+    "DisplaySkillEffects": "StatusDefense",
+    "DisplaySkillRangeTargets": "FrontLine",
+    "DisplaySkillTypeTargets": "None",
+    "DisplaySkillAttributeTargets": "None",
+    "DisplaySkillRoleTargets": "None",
+    "DisplaySkillOtherTargets": "None"
+  },
+  {
+    "type": "SkillMaster",
+    "Id": 400298,
+    "Name": "HP上昇【カリナ】",
+    "Type": "Passive",
+    "Kind": "Support",
+    "AdditionalKinds": [
+      {
+        "type": "AdditionalSkillKind",
+        "Level": 1,
+        "Value": [
+          "Support"
+        ]
+      }
+    ],
+    "ResourceCost": 0,
+    "CoolTime": null,
+    "Features": "None",
+    "DefaultMaxLevel": 1,
+    "CoolTimeUpdateTiming": null,
+    "DescriptionTemplates": [
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 1,
+        "Template": "戦闘開始時に発動。カリナ・ジェンティーレのHPを{hp}上昇させる"
+      }
+    ],
+    "TemplateTags": [
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "hp",
+        "InterpolationMode": "Fixed",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 1500
+          }
+        ]
+      }
+    ],
+    "SkillLevelPatternMasterId": 11,
+    "DisplaySkillPowerTagName": null,
+    "DisplayAttacksCountTagName": null,
+    "DisplayTargetType": "SelfAndFriends",
+    "DisplayTargetRange": null,
+    "DisplayTargetPriority": null,
+    "DisplaySkillEffects": "StatusMaxHp",
+    "DisplaySkillRangeTargets": "None",
+    "DisplaySkillTypeTargets": "None",
+    "DisplaySkillAttributeTargets": "None",
+    "DisplaySkillRoleTargets": "None",
+    "DisplaySkillOtherTargets": "BaseCharacter"
+  },
+  {
+    "type": "SkillMaster",
+    "Id": 400299,
+    "Name": "防御上昇【カリナ】",
+    "Type": "Passive",
+    "Kind": "Support",
+    "AdditionalKinds": [
+      {
+        "type": "AdditionalSkillKind",
+        "Level": 1,
+        "Value": [
+          "Support"
+        ]
+      }
+    ],
+    "ResourceCost": 0,
+    "CoolTime": null,
+    "Features": "None",
+    "DefaultMaxLevel": 1,
+    "CoolTimeUpdateTiming": null,
+    "DescriptionTemplates": [
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 1,
+        "Template": "戦闘開始時に発動。カリナ・ジェンティーレの防御力を{def}上昇させる"
+      }
+    ],
+    "TemplateTags": [
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "def",
+        "InterpolationMode": "Fixed",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 500
+          }
+        ]
+      }
+    ],
+    "SkillLevelPatternMasterId": 11,
+    "DisplaySkillPowerTagName": null,
+    "DisplayAttacksCountTagName": null,
+    "DisplayTargetType": "SelfAndFriends",
+    "DisplayTargetRange": null,
+    "DisplayTargetPriority": null,
+    "DisplaySkillEffects": "StatusAttack",
+    "DisplaySkillRangeTargets": "None",
+    "DisplaySkillTypeTargets": "None",
+    "DisplaySkillAttributeTargets": "None",
+    "DisplaySkillRoleTargets": "None",
+    "DisplaySkillOtherTargets": "BaseCharacter"
+  },
+  {
+    "type": "SkillMaster",
+    "Id": 400300,
+    "Name": "ダメージ減少【敵左列前衛】",
+    "Type": "Passive",
+    "Kind": "Interference",
+    "AdditionalKinds": [
+      {
+        "type": "AdditionalSkillKind",
+        "Level": 1,
+        "Value": [
+          "Interference"
+        ]
+      }
+    ],
+    "ResourceCost": 0,
+    "CoolTime": null,
+    "Features": "None",
+    "DefaultMaxLevel": 1,
+    "CoolTimeUpdateTiming": null,
+    "DescriptionTemplates": [
+      {
+        "type": "SkillDescriptionTemplate",
+        "Level": 1,
+        "Template": "戦闘開始時に発動。左列前衛の敵の与ダメージを{dmg}%減少させる"
+      }
+    ],
+    "TemplateTags": [
+      {
+        "type": "SkillTemplateTag",
+        "TagName": "dmg",
+        "InterpolationMode": "Fixed",
+        "Values": [
+          {
+            "type": "TagValue",
+            "Level": 1,
+            "Value": 1.3
+          }
+        ]
+      }
+    ],
+    "SkillLevelPatternMasterId": 11,
+    "DisplaySkillPowerTagName": null,
+    "DisplayAttacksCountTagName": null,
+    "DisplayTargetType": "Enemies",
+    "DisplayTargetRange": null,
+    "DisplayTargetPriority": null,
+    "DisplaySkillEffects": "DealtDamage",
+    "DisplaySkillRangeTargets": [
+      "FrontLine",
+      "LeftColumn"
+    ],
     "DisplaySkillTypeTargets": "None",
     "DisplaySkillAttributeTargets": "None",
     "DisplaySkillRoleTargets": "None",

@@ -70,5 +70,77 @@
     "MaxRankingPercent": 1,
     "RewardPackageMasterId": 2101006,
     "AdditionalRewardPackageMasterId": 2101012
+  },
+  {
+    "type": "CompositeTacticDamageRankingRewardMaster",
+    "Id": 7,
+    "CompositeTacticMasterId": 2,
+    "Order": 1,
+    "MinRanking": 1,
+    "MaxRanking": 1,
+    "MinRankingPercent": null,
+    "MaxRankingPercent": null,
+    "RewardPackageMasterId": 2101001,
+    "AdditionalRewardPackageMasterId": 2101007
+  },
+  {
+    "type": "CompositeTacticDamageRankingRewardMaster",
+    "Id": 8,
+    "CompositeTacticMasterId": 2,
+    "Order": 2,
+    "MinRanking": 2,
+    "MaxRanking": 5,
+    "MinRankingPercent": null,
+    "MaxRankingPercent": null,
+    "RewardPackageMasterId": 2101002,
+    "AdditionalRewardPackageMasterId": 2101008
+  },
+  {
+    "type": "CompositeTacticDamageRankingRewardMaster",
+    "Id": 9,
+    "CompositeTacticMasterId": 2,
+    "Order": 3,
+    "MinRanking": 6,
+    "MaxRanking": 10,
+    "MinRankingPercent": null,
+    "MaxRankingPercent": null,
+    "RewardPackageMasterId": 2101003,
+    "AdditionalRewardPackageMasterId": 2101009
+  },
+  {
+    "type": "CompositeTacticDamageRankingRewardMaster",
+    "Id": 10,
+    "CompositeTacticMasterId": 2,
+    "Order": 4,
+    "MinRanking": 11,
+    "MaxRanking": 50,
+    "MinRankingPercent": null,
+    "MaxRankingPercent": null,
+    "RewardPackageMasterId": 2101004,
+    "AdditionalRewardPackageMasterId": 2101010
+  },
+  {
+    "type": "CompositeTacticDamageRankingRewardMaster",
+    "Id": 11,
+    "CompositeTacticMasterId": 2,
+    "Order": 5,
+    "MinRanking": 51,
+    "MaxRanking": 100,
+    "MinRankingPercent": null,
+    "MaxRankingPercent": null,
+    "RewardPackageMasterId": 2101005,
+    "AdditionalRewardPackageMasterId": 2101011
+  },
+  {
+    "type": "CompositeTacticDamageRankingRewardMaster",
+    "Id": 12,
+    "CompositeTacticMasterId": 2,
+    "Order": 6,
+    "MinRanking": null,
+    "MaxRanking": null,
+    "MinRankingPercent": 0,
+    "MaxRankingPercent": 1,
+    "RewardPackageMasterId": 2101006,
+    "AdditionalRewardPackageMasterId": 2101012
   }
 ]

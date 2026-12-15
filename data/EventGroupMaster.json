@@ -740,5 +740,33 @@
     "LogoFrameAssetId": null,
     "MovieAssetId": null,
     "IntroductionEpisodeMasterId": null
+  },
+  {
+    "type": "EventGroupMaster",
+    "Id": 54,
+    "Name": "クリぼっ■応援大作戦☆彡",
+    "ActivateType": "EventGroup",
+    "StartDate": "2026-12-15T12:30:00+09:00",
+    "QuestCloseDate": "2026-12-29T04:59:59+09:00",
+    "EndDate": "2027-01-05T04:59:59+09:00",
+    "Order": 54,
+    "LogoAssetId": "33",
+    "LogoFrameAssetId": "100",
+    "MovieAssetId": "20033",
+    "IntroductionEpisodeMasterId": null
+  },
+  {
+    "type": "EventGroupMaster",
+    "Id": 55,
+    "Name": "複合戦術演習",
+    "ActivateType": "EventGroup",
+    "StartDate": "2026-12-22T12:30:00+09:00",
+    "QuestCloseDate": "2027-01-02T04:59:59+09:00",
+    "EndDate": "2027-01-09T04:59:59+09:00",
+    "Order": 55,
+    "LogoAssetId": null,
+    "LogoFrameAssetId": null,
+    "MovieAssetId": null,
+    "IntroductionEpisodeMasterId": null
   }
 ]
