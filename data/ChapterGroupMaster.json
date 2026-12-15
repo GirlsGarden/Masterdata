@@ -8,7 +8,8 @@
     "Order": 1,
     "BannerAssetId": "1000",
     "BackgroundAssetType": "Adventure",
-    "BackgroundAssetId": "15"
+    "BackgroundAssetId": "15",
+    "ChapterGroupCategoryMasterId": null
   },
   {
     "type": "ChapterGroupMaster",
@@ -19,7 +20,8 @@
     "Order": 2,
     "BannerAssetId": "1001",
     "BackgroundAssetType": "Memory",
-    "BackgroundAssetId": "10001"
+    "BackgroundAssetId": "10001",
+    "ChapterGroupCategoryMasterId": null
   },
   {
     "type": "ChapterGroupMaster",
@@ -30,7 +32,8 @@
     "Order": 3,
     "BannerAssetId": "1002",
     "BackgroundAssetType": "Adventure",
-    "BackgroundAssetId": "100"
+    "BackgroundAssetId": "100",
+    "ChapterGroupCategoryMasterId": null
   },
   {
     "type": "ChapterGroupMaster",
@@ -41,7 +44,8 @@
     "Order": 4,
     "BannerAssetId": "1003",
     "BackgroundAssetType": "Adventure",
-    "BackgroundAssetId": "160"
+    "BackgroundAssetId": "160",
+    "ChapterGroupCategoryMasterId": null
   },
   {
     "type": "ChapterGroupMaster",
@@ -52,7 +56,8 @@
     "Order": 5,
     "BannerAssetId": "1004",
     "BackgroundAssetType": "Adventure",
-    "BackgroundAssetId": "450"
+    "BackgroundAssetId": "450",
+    "ChapterGroupCategoryMasterId": null
   },
   {
     "type": "ChapterGroupMaster",
@@ -63,7 +68,8 @@
     "Order": 6,
     "BannerAssetId": "1005",
     "BackgroundAssetType": "Adventure",
-    "BackgroundAssetId": "530"
+    "BackgroundAssetId": "530",
+    "ChapterGroupCategoryMasterId": null
   },
   {
     "type": "ChapterGroupMaster",
@@ -74,7 +80,8 @@
     "Order": 7,
     "BannerAssetId": "1006",
     "BackgroundAssetType": "Adventure",
-    "BackgroundAssetId": "630"
+    "BackgroundAssetId": "630",
+    "ChapterGroupCategoryMasterId": null
   },
   {
     "type": "ChapterGroupMaster",
@@ -85,7 +92,8 @@
     "Order": 8,
     "BannerAssetId": "1007",
     "BackgroundAssetType": "Adventure",
-    "BackgroundAssetId": "765"
+    "BackgroundAssetId": "765",
+    "ChapterGroupCategoryMasterId": null
   },
   {
     "type": "ChapterGroupMaster",
@@ -96,7 +104,8 @@
     "Order": 9,
     "BannerAssetId": "1008",
     "BackgroundAssetType": "Adventure",
-    "BackgroundAssetId": "820"
+    "BackgroundAssetId": "820",
+    "ChapterGroupCategoryMasterId": null
   },
   {
     "type": "ChapterGroupMaster",
@@ -107,7 +116,8 @@
     "Order": 10,
     "BannerAssetId": "1009",
     "BackgroundAssetType": "Memory",
-    "BackgroundAssetId": "10028"
+    "BackgroundAssetId": "10028",
+    "ChapterGroupCategoryMasterId": null
   },
   {
     "type": "ChapterGroupMaster",
@@ -118,7 +128,8 @@
     "Order": 11,
     "BannerAssetId": "1010",
     "BackgroundAssetType": "Adventure",
-    "BackgroundAssetId": "1320"
+    "BackgroundAssetId": "1320",
+    "ChapterGroupCategoryMasterId": null
   },
   {
     "type": "ChapterGroupMaster",
@@ -129,7 +140,8 @@
     "Order": 12,
     "BannerAssetId": "1011",
     "BackgroundAssetType": "Adventure",
-    "BackgroundAssetId": "1400"
+    "BackgroundAssetId": "1400",
+    "ChapterGroupCategoryMasterId": null
   },
   {
     "type": "ChapterGroupMaster",
@@ -140,6 +152,7 @@
     "Order": 13,
     "BannerAssetId": "1012",
     "BackgroundAssetType": "Adventure",
-    "BackgroundAssetId": "1430"
+    "BackgroundAssetId": "1430",
+    "ChapterGroupCategoryMasterId": null
   }
 ]
