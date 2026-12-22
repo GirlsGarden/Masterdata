@@ -12911,6 +12911,46 @@
   },
   {
     "type": "SceneMaster",
+    "Id": 61083001,
+    "EpisodeMasterId": 610428,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "大胆なクリスマス衣装",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61083002,
+    "EpisodeMasterId": 610429,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "街中で注意喚起",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61083003,
+    "EpisodeMasterId": 610430,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "取れそうで取れない",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61083004,
+    "EpisodeMasterId": 610431,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "サボり中？　休憩中？",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
     "Id": 71000001,
     "EpisodeMasterId": 710001,
     "Types": "Adventure",

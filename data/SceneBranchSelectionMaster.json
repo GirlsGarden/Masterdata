@@ -3385,6 +3385,38 @@
   },
   {
     "type": "SceneBranchSelectionMaster",
+    "Id": 20230611,
+    "SceneBranchMasterId": 2023061,
+    "Answer": "任せろ",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 20230612,
+    "SceneBranchMasterId": 2023061,
+    "Answer": "失礼します",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 20230811,
+    "SceneBranchMasterId": 2023081,
+    "Answer": "選ばない",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 20230812,
+    "SceneBranchMasterId": 2023081,
+    "Answer": "どっちも食べる",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
     "Id": 40000211,
     "SceneBranchMasterId": 4000021,
     "Answer": "気にするな",
@@ -5065,6 +5097,22 @@
   },
   {
     "type": "SceneBranchSelectionMaster",
+    "Id": 40014411,
+    "SceneBranchMasterId": 4001441,
+    "Answer": "じっくり観察する",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 40014412,
+    "SceneBranchMasterId": 4001441,
+    "Answer": "無言で近づく",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
     "Id": 50000311,
     "SceneBranchMasterId": 5000031,
     "Answer": "ふふ、なんだかこうしてチームを組めて夢見たいですね。",
@@ -5924,6 +5972,22 @@
     "Id": 50005912,
     "SceneBranchMasterId": 5000591,
     "Answer": "ジーナを応援する",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 50006411,
+    "SceneBranchMasterId": 5000641,
+    "Answer": "真桜、苦しい……！",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 50006412,
+    "SceneBranchMasterId": 5000641,
+    "Answer": "そろそろ解放してくれ！",
     "IsSelectSuccess": null,
     "SceneBranchSelectAffectionMasterId": null
   },
@@ -12774,6 +12838,70 @@
     "Answer": "運動で体を温める",
     "IsSelectSuccess": false,
     "SceneBranchSelectAffectionMasterId": 1163032
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61239011,
+    "SceneBranchMasterId": 6123901,
+    "Answer": "確かに可愛い",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1433022
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61239012,
+    "SceneBranchMasterId": 6123901,
+    "Answer": "可愛いけどちょっと……",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1433021
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61240011,
+    "SceneBranchMasterId": 6124001,
+    "Answer": "カリナを手伝う",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1433022
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61240012,
+    "SceneBranchMasterId": 6124001,
+    "Answer": "忙しいと告げる",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1433021
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61241011,
+    "SceneBranchMasterId": 6124101,
+    "Answer": "そうとしか見えない",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1433022
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61241012,
+    "SceneBranchMasterId": 6124101,
+    "Answer": "そう見せておいて、実は――",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1433021
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61242011,
+    "SceneBranchMasterId": 6124201,
+    "Answer": "一緒に休憩するか？",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1433022
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61242012,
+    "SceneBranchMasterId": 6124201,
+    "Answer": "……本当のところは？",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1433021
   },
   {
     "type": "SceneBranchSelectionMaster",

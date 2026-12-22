@@ -5095,6 +5095,51 @@
   },
   {
     "type": "RewardMaster",
+    "Id": 300681,
+    "RewardPackageMasterId": 30068,
+    "Order": 0,
+    "ThingType": "Memory",
+    "ThingId": 20106,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 300691,
+    "RewardPackageMasterId": 30069,
+    "Order": 0,
+    "ThingType": "Item",
+    "ThingId": 90001,
+    "ThingQuantity": 30
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 300701,
+    "RewardPackageMasterId": 30070,
+    "Order": 0,
+    "ThingType": "Item",
+    "ThingId": 90001,
+    "ThingQuantity": 10
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 300711,
+    "RewardPackageMasterId": 30071,
+    "Order": 0,
+    "ThingType": "Item",
+    "ThingId": 90001,
+    "ThingQuantity": 5
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 300721,
+    "RewardPackageMasterId": 30072,
+    "Order": 0,
+    "ThingType": "Memory",
+    "ThingId": 20112,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
     "Id": 400011,
     "RewardPackageMasterId": 40001,
     "Order": 0,

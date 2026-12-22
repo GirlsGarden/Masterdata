@@ -3,7 +3,7 @@
     "type": "BannerMaster",
     "Id": 1,
     "Order": 100,
-    "ImageStaticPath": "1_005",
+    "ImageStaticPath": "1_006",
     "StartDate": "2025-04-01T00:00:00+09:00",
     "EndDate": null,
     "JumpType": "Gacha",
@@ -94,168 +94,13 @@
   },
   {
     "type": "BannerMaster",
-    "Id": 1008,
-    "Order": 3,
-    "ImageStaticPath": "2007_01",
-    "StartDate": "2026-12-08T12:30:00+09:00",
-    "EndDate": "2026-12-22T04:59:59+09:00",
-    "JumpType": "EventTop",
-    "JumpTargetId": 7,
-    "VisibleRatingFlags": [
-      "ShowNormal",
-      "ShowAdult"
-    ],
-    "VisibleDeviceFlags": [
-      "Web",
-      "SpAndroid",
-      "Client",
-      "AppStore",
-      "GooglePlay",
-      "SpIOS",
-      "JohrenWeb",
-      "JohrenSpAndroid",
-      "ErolabsWeb",
-      "ErolabsSpAndroid",
-      "ErolabsClient",
-      "SteamworksClient",
-      "NutakuWeb",
-      "NutakuSpAndroid",
-      "NutakuClient"
-    ]
-  },
-  {
-    "type": "BannerMaster",
-    "Id": 1053,
-    "Order": 2,
-    "ImageStaticPath": "1009",
-    "StartDate": "2026-12-01T12:30:00+09:00",
-    "EndDate": "2026-12-22T04:59:59+09:00",
-    "JumpType": "EventTop",
-    "JumpTargetId": 52,
-    "VisibleRatingFlags": [
-      "ShowNormal",
-      "ShowAdult"
-    ],
-    "VisibleDeviceFlags": [
-      "Web",
-      "SpAndroid",
-      "Client",
-      "AppStore",
-      "GooglePlay",
-      "SpIOS",
-      "JohrenWeb",
-      "JohrenSpAndroid",
-      "ErolabsWeb",
-      "ErolabsSpAndroid",
-      "ErolabsClient",
-      "SteamworksClient",
-      "NutakuWeb",
-      "NutakuSpAndroid",
-      "NutakuClient"
-    ]
-  },
-  {
-    "type": "BannerMaster",
-    "Id": 1054,
+    "Id": 1055,
     "Order": 1,
-    "ImageStaticPath": "2044",
-    "StartDate": "2026-12-15T12:30:00+09:00",
-    "EndDate": "2026-12-22T12:30:00+09:00",
+    "ImageStaticPath": "2045",
+    "StartDate": "2026-12-22T12:30:00+09:00",
+    "EndDate": "2027-01-05T04:59:59+09:00",
     "JumpType": "EventTop",
     "JumpTargetId": 54,
-    "VisibleRatingFlags": [
-      "ShowNormal",
-      "ShowAdult"
-    ],
-    "VisibleDeviceFlags": [
-      "Web",
-      "SpAndroid",
-      "Client",
-      "AppStore",
-      "GooglePlay",
-      "SpIOS",
-      "JohrenWeb",
-      "JohrenSpAndroid",
-      "ErolabsWeb",
-      "ErolabsSpAndroid",
-      "ErolabsClient",
-      "SteamworksClient",
-      "NutakuWeb",
-      "NutakuSpAndroid",
-      "NutakuClient"
-    ]
-  },
-  {
-    "type": "BannerMaster",
-    "Id": 2010,
-    "Order": 90,
-    "ImageStaticPath": "30002_01",
-    "StartDate": "2026-12-08T12:30:00+09:00",
-    "EndDate": "2026-12-22T04:59:59+09:00",
-    "JumpType": "Gacha",
-    "JumpTargetId": 30002,
-    "VisibleRatingFlags": [
-      "ShowNormal",
-      "ShowAdult"
-    ],
-    "VisibleDeviceFlags": [
-      "Web",
-      "SpAndroid",
-      "Client",
-      "AppStore",
-      "GooglePlay",
-      "SpIOS",
-      "JohrenWeb",
-      "JohrenSpAndroid",
-      "ErolabsWeb",
-      "ErolabsSpAndroid",
-      "ErolabsClient",
-      "SteamworksClient",
-      "NutakuWeb",
-      "NutakuSpAndroid",
-      "NutakuClient"
-    ]
-  },
-  {
-    "type": "BannerMaster",
-    "Id": 2011,
-    "Order": 90,
-    "ImageStaticPath": "30003_01",
-    "StartDate": "2026-12-08T12:30:00+09:00",
-    "EndDate": "2026-12-22T04:59:59+09:00",
-    "JumpType": "Gacha",
-    "JumpTargetId": 30003,
-    "VisibleRatingFlags": [
-      "ShowNormal",
-      "ShowAdult"
-    ],
-    "VisibleDeviceFlags": [
-      "Web",
-      "SpAndroid",
-      "Client",
-      "AppStore",
-      "GooglePlay",
-      "SpIOS",
-      "JohrenWeb",
-      "JohrenSpAndroid",
-      "ErolabsWeb",
-      "ErolabsSpAndroid",
-      "ErolabsClient",
-      "SteamworksClient",
-      "NutakuWeb",
-      "NutakuSpAndroid",
-      "NutakuClient"
-    ]
-  },
-  {
-    "type": "BannerMaster",
-    "Id": 2075,
-    "Order": 73,
-    "ImageStaticPath": "20060",
-    "StartDate": "2026-12-08T12:30:00+09:00",
-    "EndDate": "2026-12-22T04:59:59+09:00",
-    "JumpType": "Gacha",
-    "JumpTargetId": 20060,
     "VisibleRatingFlags": [
       "ShowNormal",
       "ShowAdult"
@@ -284,9 +129,40 @@
     "Order": 72,
     "ImageStaticPath": "20061",
     "StartDate": "2026-12-15T12:30:00+09:00",
-    "EndDate": "2026-12-29T04:59:59+09:00",
+    "EndDate": "2026-12-30T04:59:59+09:00",
     "JumpType": "Gacha",
     "JumpTargetId": 20061,
+    "VisibleRatingFlags": [
+      "ShowNormal",
+      "ShowAdult"
+    ],
+    "VisibleDeviceFlags": [
+      "Web",
+      "SpAndroid",
+      "Client",
+      "AppStore",
+      "GooglePlay",
+      "SpIOS",
+      "JohrenWeb",
+      "JohrenSpAndroid",
+      "ErolabsWeb",
+      "ErolabsSpAndroid",
+      "ErolabsClient",
+      "SteamworksClient",
+      "NutakuWeb",
+      "NutakuSpAndroid",
+      "NutakuClient"
+    ]
+  },
+  {
+    "type": "BannerMaster",
+    "Id": 2077,
+    "Order": 71,
+    "ImageStaticPath": "20062",
+    "StartDate": "2026-12-22T12:30:00+09:00",
+    "EndDate": "2027-01-05T04:59:59+09:00",
+    "JumpType": "Gacha",
+    "JumpTargetId": 20062,
     "VisibleRatingFlags": [
       "ShowNormal",
       "ShowAdult"
@@ -318,37 +194,6 @@
     "EndDate": "2026-12-29T04:59:59+09:00",
     "JumpType": "LimitedTimeShop",
     "JumpTargetId": 289,
-    "VisibleRatingFlags": [
-      "ShowNormal",
-      "ShowAdult"
-    ],
-    "VisibleDeviceFlags": [
-      "Web",
-      "SpAndroid",
-      "Client",
-      "AppStore",
-      "GooglePlay",
-      "SpIOS",
-      "JohrenWeb",
-      "JohrenSpAndroid",
-      "ErolabsWeb",
-      "ErolabsSpAndroid",
-      "ErolabsClient",
-      "SteamworksClient",
-      "NutakuWeb",
-      "NutakuSpAndroid",
-      "NutakuClient"
-    ]
-  },
-  {
-    "type": "BannerMaster",
-    "Id": 3028,
-    "Order": 1,
-    "ImageStaticPath": "1028",
-    "StartDate": "2026-12-10T12:00:00+09:00",
-    "EndDate": "2026-12-22T04:59:59+09:00",
-    "JumpType": "LimitedTimeShop",
-    "JumpTargetId": 366,
     "VisibleRatingFlags": [
       "ShowNormal",
       "ShowAdult"

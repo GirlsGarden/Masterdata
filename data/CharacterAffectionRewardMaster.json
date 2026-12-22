@@ -2682,6 +2682,34 @@
   },
   {
     "type": "CharacterAffectionRewardMaster",
+    "Id": 1413021,
+    "AffectionLevel": 10,
+    "RewardPackageMasterId": 1010801,
+    "CharacterMasterId": 141302
+  },
+  {
+    "type": "CharacterAffectionRewardMaster",
+    "Id": 1413022,
+    "AffectionLevel": 20,
+    "RewardPackageMasterId": 1010802,
+    "CharacterMasterId": 141302
+  },
+  {
+    "type": "CharacterAffectionRewardMaster",
+    "Id": 1413023,
+    "AffectionLevel": 30,
+    "RewardPackageMasterId": 1010803,
+    "CharacterMasterId": 141302
+  },
+  {
+    "type": "CharacterAffectionRewardMaster",
+    "Id": 1413024,
+    "AffectionLevel": 40,
+    "RewardPackageMasterId": 1010804,
+    "CharacterMasterId": 141302
+  },
+  {
+    "type": "CharacterAffectionRewardMaster",
     "Id": 1423011,
     "AffectionLevel": 10,
     "RewardPackageMasterId": 1006701,

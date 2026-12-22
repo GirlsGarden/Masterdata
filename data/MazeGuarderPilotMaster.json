@@ -7,6 +7,18 @@
   },
   {
     "type": "MazeGuarderPilotMaster",
+    "Id": 1081,
+    "MazeGuarderMasterId": 108,
+    "CharacterBaseMasterId": 100
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1082,
+    "MazeGuarderMasterId": 108,
+    "CharacterBaseMasterId": 101
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
     "Id": 1012,
     "MazeGuarderMasterId": 101,
     "CharacterBaseMasterId": 101
@@ -19,6 +31,18 @@
   },
   {
     "type": "MazeGuarderPilotMaster",
+    "Id": 1083,
+    "MazeGuarderMasterId": 108,
+    "CharacterBaseMasterId": 102
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1084,
+    "MazeGuarderMasterId": 108,
+    "CharacterBaseMasterId": 103
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
     "Id": 1014,
     "MazeGuarderMasterId": 101,
     "CharacterBaseMasterId": 103
@@ -27,6 +51,12 @@
     "type": "MazeGuarderPilotMaster",
     "Id": 1015,
     "MazeGuarderMasterId": 101,
+    "CharacterBaseMasterId": 104
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1085,
+    "MazeGuarderMasterId": 108,
     "CharacterBaseMasterId": 104
   },
   {
@@ -52,6 +82,18 @@
     "Id": 1019,
     "MazeGuarderMasterId": 101,
     "CharacterBaseMasterId": 108
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 10110,
+    "MazeGuarderMasterId": 101,
+    "CharacterBaseMasterId": 109
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1111,
+    "MazeGuarderMasterId": 111,
+    "CharacterBaseMasterId": 110
   },
   {
     "type": "MazeGuarderPilotMaster",
@@ -87,6 +129,12 @@
     "type": "MazeGuarderPilotMaster",
     "Id": 1026,
     "MazeGuarderMasterId": 102,
+    "CharacterBaseMasterId": 115
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1121,
+    "MazeGuarderMasterId": 112,
     "CharacterBaseMasterId": 115
   },
   {
@@ -145,12 +193,6 @@
   },
   {
     "type": "MazeGuarderPilotMaster",
-    "Id": 1045,
-    "MazeGuarderMasterId": 104,
-    "CharacterBaseMasterId": 129
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
     "Id": 1051,
     "MazeGuarderMasterId": 105,
     "CharacterBaseMasterId": 125
@@ -175,6 +217,12 @@
   },
   {
     "type": "MazeGuarderPilotMaster",
+    "Id": 1045,
+    "MazeGuarderMasterId": 104,
+    "CharacterBaseMasterId": 129
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
     "Id": 1061,
     "MazeGuarderMasterId": 106,
     "CharacterBaseMasterId": 130
@@ -187,141 +235,15 @@
   },
   {
     "type": "MazeGuarderPilotMaster",
-    "Id": 1063,
-    "MazeGuarderMasterId": 106,
-    "CharacterBaseMasterId": 141
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1064,
-    "MazeGuarderMasterId": 106,
-    "CharacterBaseMasterId": 142
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1071,
-    "MazeGuarderMasterId": 107,
-    "CharacterBaseMasterId": 138
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1072,
-    "MazeGuarderMasterId": 107,
-    "CharacterBaseMasterId": 139
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1073,
-    "MazeGuarderMasterId": 107,
-    "CharacterBaseMasterId": 140
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1081,
-    "MazeGuarderMasterId": 108,
-    "CharacterBaseMasterId": 100
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1082,
-    "MazeGuarderMasterId": 108,
-    "CharacterBaseMasterId": 101
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1083,
-    "MazeGuarderMasterId": 108,
-    "CharacterBaseMasterId": 102
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1084,
-    "MazeGuarderMasterId": 108,
-    "CharacterBaseMasterId": 103
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1085,
-    "MazeGuarderMasterId": 108,
-    "CharacterBaseMasterId": 104
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1091,
-    "MazeGuarderMasterId": 109,
-    "CharacterBaseMasterId": 154
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1101,
-    "MazeGuarderMasterId": 110,
-    "CharacterBaseMasterId": 144
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1102,
-    "MazeGuarderMasterId": 110,
-    "CharacterBaseMasterId": 143
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1103,
-    "MazeGuarderMasterId": 110,
-    "CharacterBaseMasterId": 146
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1104,
-    "MazeGuarderMasterId": 110,
-    "CharacterBaseMasterId": 145
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1105,
-    "MazeGuarderMasterId": 110,
-    "CharacterBaseMasterId": 147
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1111,
-    "MazeGuarderMasterId": 111,
-    "CharacterBaseMasterId": 110
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1121,
-    "MazeGuarderMasterId": 112,
-    "CharacterBaseMasterId": 115
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1131,
-    "MazeGuarderMasterId": 113,
-    "CharacterBaseMasterId": 144
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1132,
-    "MazeGuarderMasterId": 113,
-    "CharacterBaseMasterId": 143
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1141,
-    "MazeGuarderMasterId": 114,
-    "CharacterBaseMasterId": 162
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
-    "Id": 1142,
-    "MazeGuarderMasterId": 114,
-    "CharacterBaseMasterId": 163
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
     "Id": 9001,
     "MazeGuarderMasterId": 900,
     "CharacterBaseMasterId": 132
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 9011,
+    "MazeGuarderMasterId": 901,
+    "CharacterBaseMasterId": 133
   },
   {
     "type": "MazeGuarderPilotMaster",
@@ -349,9 +271,75 @@
   },
   {
     "type": "MazeGuarderPilotMaster",
-    "Id": 9011,
-    "MazeGuarderMasterId": 901,
-    "CharacterBaseMasterId": 133
+    "Id": 1071,
+    "MazeGuarderMasterId": 107,
+    "CharacterBaseMasterId": 138
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1072,
+    "MazeGuarderMasterId": 107,
+    "CharacterBaseMasterId": 139
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1073,
+    "MazeGuarderMasterId": 107,
+    "CharacterBaseMasterId": 140
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1063,
+    "MazeGuarderMasterId": 106,
+    "CharacterBaseMasterId": 141
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1064,
+    "MazeGuarderMasterId": 106,
+    "CharacterBaseMasterId": 142
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1102,
+    "MazeGuarderMasterId": 110,
+    "CharacterBaseMasterId": 143
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1132,
+    "MazeGuarderMasterId": 113,
+    "CharacterBaseMasterId": 143
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1131,
+    "MazeGuarderMasterId": 113,
+    "CharacterBaseMasterId": 144
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1101,
+    "MazeGuarderMasterId": 110,
+    "CharacterBaseMasterId": 144
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1104,
+    "MazeGuarderMasterId": 110,
+    "CharacterBaseMasterId": 145
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1103,
+    "MazeGuarderMasterId": 110,
+    "CharacterBaseMasterId": 146
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1105,
+    "MazeGuarderMasterId": 110,
+    "CharacterBaseMasterId": 147
   },
   {
     "type": "MazeGuarderPilotMaster",
@@ -379,12 +367,6 @@
   },
   {
     "type": "MazeGuarderPilotMaster",
-    "Id": 9052,
-    "MazeGuarderMasterId": 905,
-    "CharacterBaseMasterId": 156
-  },
-  {
-    "type": "MazeGuarderPilotMaster",
     "Id": 9061,
     "MazeGuarderMasterId": 906,
     "CharacterBaseMasterId": 152
@@ -397,8 +379,26 @@
   },
   {
     "type": "MazeGuarderPilotMaster",
-    "Id": 10110,
-    "MazeGuarderMasterId": 101,
-    "CharacterBaseMasterId": 109
+    "Id": 1091,
+    "MazeGuarderMasterId": 109,
+    "CharacterBaseMasterId": 154
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 9052,
+    "MazeGuarderMasterId": 905,
+    "CharacterBaseMasterId": 156
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1141,
+    "MazeGuarderMasterId": 114,
+    "CharacterBaseMasterId": 162
+  },
+  {
+    "type": "MazeGuarderPilotMaster",
+    "Id": 1142,
+    "MazeGuarderMasterId": 114,
+    "CharacterBaseMasterId": 163
   }
 ]

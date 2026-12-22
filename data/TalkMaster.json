@@ -1045,6 +1045,18 @@
   },
   {
     "type": "TalkMaster",
+    "Id": 1413021,
+    "CallCharacterMasterId": 141302,
+    "Order": 141002,
+    "Title": "からかい合戦の後始末",
+    "IsVideoTalk": false,
+    "CharacterMasterId": 141302,
+    "AffectionLevel": null,
+    "LocationNodeMasterId": null,
+    "EpisodeMasterId": 400144
+  },
+  {
+    "type": "TalkMaster",
     "Id": 1423011,
     "CallCharacterMasterId": 142301,
     "Order": 142001,

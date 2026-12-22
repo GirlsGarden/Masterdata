@@ -1158,6 +1158,19 @@
   },
   {
     "type": "ChapterMaster",
+    "Id": 200046,
+    "Title": "SECOND",
+    "SubTitle": "イベントストーリー",
+    "Order": 2,
+    "EventMasterId": 1045,
+    "AssetId": "2045",
+    "Overview": "",
+    "ChapterGroupMasterId": null,
+    "Interlude": "",
+    "LoggedInActivateMasterId": null
+  },
+  {
+    "type": "ChapterMaster",
     "Id": 300001,
     "Title": "1-EP",
     "SubTitle": "",

@@ -4094,7 +4094,52 @@
         "IsTargetingFriendlyParty": true
       }
     ],
+    "IsReleased": true
+  },
+  {
+    "type": "MemoryMaster",
+    "Id": 20106,
+    "Rarity": "Ssr",
+    "Name": "プレゼントは……？",
+    "Description": "皆で色々と話し合って、決めたんですけど…… \\nプレゼントは、わ、わ、わた……あううぅ……",
+    "AssetId": "20077",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 1,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400301,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 16,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400302,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
     "IsReleased": false
+  },
+  {
+    "type": "MemoryMaster",
+    "Id": 20112,
+    "Rarity": "Ssr",
+    "Name": "今年最後のお祭りです！",
+    "Description": "どんなに寒くても、参加者さん達の情熱が集まれば、\\n身体までぽかぽかですねっ！",
+    "AssetId": "20086",
+    "Highlights": null,
+    "IsReleased": true
   },
   {
     "type": "MemoryMaster",
@@ -5375,7 +5420,32 @@
     "Name": "聖夜にきらめく汗粒",
     "Description": "あの拍手と大歓声、聞きましたか！？\\nそれに子ども達の笑顔……私達、無事にやりとげられたんですね！",
     "AssetId": "30047",
-    "Highlights": null,
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": 7,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400303,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Physical",
+        "SkillMasterId": 400304,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
     "IsReleased": false
   }
 ]

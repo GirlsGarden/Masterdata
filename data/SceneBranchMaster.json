@@ -1273,6 +1273,18 @@
   },
   {
     "type": "SceneBranchMaster",
+    "Id": 2023061,
+    "Type": "Normal",
+    "IsRequireSelection": false
+  },
+  {
+    "type": "SceneBranchMaster",
+    "Id": 2023081,
+    "Type": "Normal",
+    "IsRequireSelection": false
+  },
+  {
+    "type": "SceneBranchMaster",
     "Id": 4000021,
     "Type": "Normal",
     "IsRequireSelection": false
@@ -1903,6 +1915,12 @@
   },
   {
     "type": "SceneBranchMaster",
+    "Id": 4001441,
+    "Type": "Normal",
+    "IsRequireSelection": false
+  },
+  {
+    "type": "SceneBranchMaster",
     "Id": 5000031,
     "Type": "Normal",
     "IsRequireSelection": false
@@ -2222,6 +2240,12 @@
   {
     "type": "SceneBranchMaster",
     "Id": 5000591,
+    "Type": "Normal",
+    "IsRequireSelection": false
+  },
+  {
+    "type": "SceneBranchMaster",
+    "Id": 5000641,
     "Type": "Normal",
     "IsRequireSelection": false
   },
@@ -4790,6 +4814,30 @@
   {
     "type": "SceneBranchMaster",
     "Id": 6123801,
+    "Type": "Spot",
+    "IsRequireSelection": false
+  },
+  {
+    "type": "SceneBranchMaster",
+    "Id": 6123901,
+    "Type": "Spot",
+    "IsRequireSelection": false
+  },
+  {
+    "type": "SceneBranchMaster",
+    "Id": 6124001,
+    "Type": "Spot",
+    "IsRequireSelection": false
+  },
+  {
+    "type": "SceneBranchMaster",
+    "Id": 6124101,
+    "Type": "Spot",
+    "IsRequireSelection": false
+  },
+  {
+    "type": "SceneBranchMaster",
+    "Id": 6124201,
     "Type": "Spot",
     "IsRequireSelection": false
   },

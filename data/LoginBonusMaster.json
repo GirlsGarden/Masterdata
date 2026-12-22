@@ -16,21 +16,6 @@
   },
   {
     "type": "LoginBonusMaster",
-    "Id": 2072,
-    "Name": "PICKUP DAILY LOGIN",
-    "Type": "Campaign",
-    "Order": 1,
-    "StartDate": "2026-12-08T12:30:00+09:00",
-    "StartDeadlineDate": null,
-    "EndDate": "2026-12-22T04:59:59+09:00",
-    "ExtraLoginBonusMasterId": null,
-    "IsLoop": false,
-    "AssetId": "4018",
-    "SpineAssetId": "163301s",
-    "BackgroundAssetId": "2001"
-  },
-  {
-    "type": "LoginBonusMaster",
     "Id": 2073,
     "Name": "PICKUP DAILY LOGIN",
     "Type": "Campaign",
@@ -42,6 +27,21 @@
     "IsLoop": false,
     "AssetId": "4019",
     "SpineAssetId": "116303s",
+    "BackgroundAssetId": "2001"
+  },
+  {
+    "type": "LoginBonusMaster",
+    "Id": 2074,
+    "Name": "PICKUP DAILY LOGIN",
+    "Type": "Campaign",
+    "Order": 1,
+    "StartDate": "2026-12-22T12:30:00+09:00",
+    "StartDeadlineDate": null,
+    "EndDate": "2027-01-05T04:59:59+09:00",
+    "ExtraLoginBonusMasterId": null,
+    "IsLoop": false,
+    "AssetId": "4020",
+    "SpineAssetId": "141302s",
     "BackgroundAssetId": "2001"
   },
   {
