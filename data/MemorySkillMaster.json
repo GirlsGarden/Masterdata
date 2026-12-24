@@ -1716,6 +1716,20 @@
   },
   {
     "type": "MemorySkillMaster",
+    "Id": 201061,
+    "Order": 1,
+    "MemoryMasterId": 20106,
+    "SkillMasterId": 400301
+  },
+  {
+    "type": "MemorySkillMaster",
+    "Id": 201062,
+    "Order": 2,
+    "MemoryMasterId": 20106,
+    "SkillMasterId": 400302
+  },
+  {
+    "type": "MemorySkillMaster",
     "Id": 201121,
     "Order": 1,
     "MemoryMasterId": 20112,
@@ -2385,5 +2399,19 @@
     "Order": 2,
     "MemoryMasterId": 30047,
     "SkillMasterId": 400295
+  },
+  {
+    "type": "MemorySkillMaster",
+    "Id": 300481,
+    "Order": 1,
+    "MemoryMasterId": 30048,
+    "SkillMasterId": 400303
+  },
+  {
+    "type": "MemorySkillMaster",
+    "Id": 300482,
+    "Order": 2,
+    "MemoryMasterId": 30048,
+    "SkillMasterId": 400304
   }
 ]

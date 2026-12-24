@@ -215,5 +215,36 @@
       "NutakuSpAndroid",
       "NutakuClient"
     ]
+  },
+  {
+    "type": "BannerMaster",
+    "Id": 3029,
+    "Order": 1,
+    "ImageStaticPath": "1029",
+    "StartDate": "2026-12-24T12:00:00+09:00",
+    "EndDate": "2027-01-05T04:59:00+09:00",
+    "JumpType": "LimitedTimeShop",
+    "JumpTargetId": 375,
+    "VisibleRatingFlags": [
+      "ShowNormal",
+      "ShowAdult"
+    ],
+    "VisibleDeviceFlags": [
+      "Web",
+      "SpAndroid",
+      "Client",
+      "AppStore",
+      "GooglePlay",
+      "SpIOS",
+      "JohrenWeb",
+      "JohrenSpAndroid",
+      "ErolabsWeb",
+      "ErolabsSpAndroid",
+      "ErolabsClient",
+      "SteamworksClient",
+      "NutakuWeb",
+      "NutakuSpAndroid",
+      "NutakuClient"
+    ]
   }
 ]
