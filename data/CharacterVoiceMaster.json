@@ -6,7 +6,8 @@
     "UnlockAffectionLevel": null,
     "Name": "自己紹介",
     "AssetId": "Introduction",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -15,7 +16,8 @@
     "UnlockAffectionLevel": null,
     "Name": "ホームⅠ",
     "AssetId": "HomeNormal1",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -24,7 +26,8 @@
     "UnlockAffectionLevel": null,
     "Name": "ホームⅡ",
     "AssetId": "HomeNormal2",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -33,7 +36,8 @@
     "UnlockAffectionLevel": null,
     "Name": "ホームⅢ",
     "AssetId": "HomeNormal3",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -42,7 +46,8 @@
     "UnlockAffectionLevel": null,
     "Name": "ホーム放置",
     "AssetId": "LeaveAlone",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -51,7 +56,8 @@
     "UnlockAffectionLevel": 30,
     "Name": "元旦",
     "AssetId": "NewYear",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -60,7 +66,8 @@
     "UnlockAffectionLevel": 30,
     "Name": "バレンタイン",
     "AssetId": "Valentine",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -69,7 +76,8 @@
     "UnlockAffectionLevel": 30,
     "Name": "ホワイトデー",
     "AssetId": "WhiteDay",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -78,7 +86,8 @@
     "UnlockAffectionLevel": 30,
     "Name": "エイプリルフール",
     "AssetId": "AprilFool",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -87,7 +96,8 @@
     "UnlockAffectionLevel": 30,
     "Name": "ジューンブライド",
     "AssetId": "JuneBride",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -96,7 +106,8 @@
     "UnlockAffectionLevel": 30,
     "Name": "七夕",
     "AssetId": "Tanabata",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -105,7 +116,8 @@
     "UnlockAffectionLevel": 30,
     "Name": "ハロウィン",
     "AssetId": "Halloween",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -114,7 +126,8 @@
     "UnlockAffectionLevel": 30,
     "Name": "クリスマス",
     "AssetId": "Christmas",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -123,7 +136,8 @@
     "UnlockAffectionLevel": 40,
     "Name": "生徒の誕生日",
     "AssetId": "CharacterBirthday",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -132,7 +146,8 @@
     "UnlockAffectionLevel": null,
     "Name": "レベルアップ",
     "AssetId": "EnhanceLevel",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -141,7 +156,8 @@
     "UnlockAffectionLevel": 10,
     "Name": "限界突破Ⅰ",
     "AssetId": "LimitBreak1",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -150,7 +166,8 @@
     "UnlockAffectionLevel": 40,
     "Name": "限界突破Ⅱ",
     "AssetId": "LimitBreak2",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -159,7 +176,8 @@
     "UnlockAffectionLevel": null,
     "Name": "スキル強化",
     "AssetId": "EnhanceSkill",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -168,7 +186,8 @@
     "UnlockAffectionLevel": null,
     "Name": "モジュール強化",
     "AssetId": "EnhanceModule",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -177,7 +196,8 @@
     "UnlockAffectionLevel": null,
     "Name": "プレゼント",
     "AssetId": "Present",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -186,7 +206,8 @@
     "UnlockAffectionLevel": null,
     "Name": "プレゼント（好物）",
     "AssetId": "FavoritePresent",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -195,7 +216,8 @@
     "UnlockAffectionLevel": null,
     "Name": "親愛度UP",
     "AssetId": "EnhanceLikability",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -204,7 +226,8 @@
     "UnlockAffectionLevel": null,
     "Name": "出撃",
     "AssetId": "QuestStart",
-    "Category": "SyctemVoice"
+    "Category": "SyctemVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -213,7 +236,8 @@
     "UnlockAffectionLevel": null,
     "Name": "戦闘開始Ⅰ",
     "AssetId": "StartNormal",
-    "Category": "BattleVoice"
+    "Category": "BattleVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -222,7 +246,8 @@
     "UnlockAffectionLevel": null,
     "Name": "戦闘開始Ⅱ",
     "AssetId": "StartBoss",
-    "Category": "BattleVoice"
+    "Category": "BattleVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -231,7 +256,8 @@
     "UnlockAffectionLevel": null,
     "Name": "勝利",
     "AssetId": "Victory",
-    "Category": "BattleVoice"
+    "Category": "BattleVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -240,7 +266,8 @@
     "UnlockAffectionLevel": null,
     "Name": "敗北",
     "AssetId": "Defeat",
-    "Category": "BattleVoice"
+    "Category": "BattleVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -249,7 +276,8 @@
     "UnlockAffectionLevel": null,
     "Name": "アクティブスキルⅠ",
     "AssetId": "ActiveSkill1",
-    "Category": "BattleVoice"
+    "Category": "BattleVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -258,7 +286,8 @@
     "UnlockAffectionLevel": null,
     "Name": "アクティブスキルⅡ",
     "AssetId": "ActiveSkill2",
-    "Category": "BattleVoice"
+    "Category": "BattleVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -267,7 +296,8 @@
     "UnlockAffectionLevel": null,
     "Name": "パッシブスキルⅠ",
     "AssetId": "PassiveSkill1",
-    "Category": "BattleVoice"
+    "Category": "BattleVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -276,7 +306,8 @@
     "UnlockAffectionLevel": null,
     "Name": "パッシブスキルⅡ",
     "AssetId": "PassiveSkill2",
-    "Category": "BattleVoice"
+    "Category": "BattleVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -285,7 +316,8 @@
     "UnlockAffectionLevel": null,
     "Name": "エクストラスキル",
     "AssetId": "EXSkill",
-    "Category": "BattleVoice"
+    "Category": "BattleVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -294,7 +326,8 @@
     "UnlockAffectionLevel": null,
     "Name": "被弾Ⅰ",
     "AssetId": "Hit1",
-    "Category": "BattleVoice"
+    "Category": "BattleVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -303,7 +336,8 @@
     "UnlockAffectionLevel": null,
     "Name": "被弾Ⅱ",
     "AssetId": "Hit2",
-    "Category": "BattleVoice"
+    "Category": "BattleVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -312,7 +346,8 @@
     "UnlockAffectionLevel": null,
     "Name": "被弾Ⅲ",
     "AssetId": "Hit3",
-    "Category": "BattleVoice"
+    "Category": "BattleVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -321,7 +356,8 @@
     "UnlockAffectionLevel": null,
     "Name": "支援",
     "AssetId": "Support",
-    "Category": "BattleVoice"
+    "Category": "BattleVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -330,7 +366,8 @@
     "UnlockAffectionLevel": null,
     "Name": "妨害",
     "AssetId": "Jamming",
-    "Category": "BattleVoice"
+    "Category": "BattleVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -339,7 +376,8 @@
     "UnlockAffectionLevel": null,
     "Name": "敵撃破",
     "AssetId": "Annihilated",
-    "Category": "BattleVoice"
+    "Category": "BattleVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -348,7 +386,8 @@
     "UnlockAffectionLevel": null,
     "Name": "戦闘不能",
     "AssetId": "Defeated",
-    "Category": "BattleVoice"
+    "Category": "BattleVoice",
+    "GroupNumber": null
   },
   {
     "type": "CharacterVoiceMaster",
@@ -357,6 +396,7 @@
     "UnlockAffectionLevel": null,
     "Name": "行動不能",
     "AssetId": "ActionSkip",
-    "Category": "BattleVoice"
+    "Category": "BattleVoice",
+    "GroupNumber": null
   }
 ]
