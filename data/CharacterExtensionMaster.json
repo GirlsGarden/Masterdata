@@ -48,5 +48,15 @@
     "AssetId": "501302",
     "CustomStandAssetId": "501302s",
     "FaceLocator": 1
+  },
+  {
+    "type": "CharacterExtensionMaster",
+    "Id": 6,
+    "CharacterMasterId": 165301,
+    "CharacterBaseMasterId": null,
+    "ExtensionTypes": "Costume",
+    "AssetId": null,
+    "CustomStandAssetId": "n10009",
+    "FaceLocator": null
   }
 ]

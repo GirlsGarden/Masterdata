@@ -768,5 +768,19 @@
     "LogoFrameAssetId": null,
     "MovieAssetId": null,
     "IntroductionEpisodeMasterId": null
+  },
+  {
+    "type": "EventGroupMaster",
+    "Id": 56,
+    "Name": "募る想いに酔いしれて",
+    "ActivateType": "EventGroup",
+    "StartDate": "2027-01-01T00:00:00+09:00",
+    "QuestCloseDate": "2027-01-12T04:59:59+09:00",
+    "EndDate": "2027-01-19T04:59:59+09:00",
+    "Order": 56,
+    "LogoAssetId": "34",
+    "LogoFrameAssetId": "100",
+    "MovieAssetId": "20034",
+    "IntroductionEpisodeMasterId": null
   }
 ]

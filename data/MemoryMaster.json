@@ -691,6 +691,29 @@
   },
   {
     "type": "MemoryMaster",
+    "Id": 10035,
+    "Rarity": "Sr",
+    "Name": "等身大の寄り添い",
+    "Description": "な、何も……！　その、わたしが……！\nみ、皆さんのお役に立ちたくて……！",
+    "AssetId": "10040",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Control",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400305,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": false
+  },
+  {
+    "type": "MemoryMaster",
     "Id": 20001,
     "Rarity": "Ssr",
     "Name": "ふたりきりの勉強会",
@@ -4133,6 +4156,79 @@
   },
   {
     "type": "MemoryMaster",
+    "Id": 20107,
+    "Rarity": "Ssr",
+    "Name": "見知らぬ道ならあなたとふたりで",
+    "Description": "ええ。人も多いですし、\n迷子になってはいけませんから。",
+    "AssetId": "121303",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 121,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400306,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": [
+          "Smart",
+          "Shy"
+        ],
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400307,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": false
+  },
+  {
+    "type": "MemoryMaster",
+    "Id": 20108,
+    "Rarity": "Ssr",
+    "Name": "ニューイヤー・ニュープレイ",
+    "Description": "……もう少しだけ、勇気をください。",
+    "AssetId": "165301",
+    "Highlights": [
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": 165,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Unspecified",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400308,
+        "IsTargetingFriendlyParty": true
+      },
+      {
+        "type": "MemoryHighlight",
+        "CharacterMasterId": null,
+        "CharacterBaseMasterId": null,
+        "CharacterTeamMasterId": null,
+        "CharacterRole": "Unspecified",
+        "CharacterAttribute": "Cute",
+        "PartyPosition": null,
+        "CharacterType": "Unspecified",
+        "SkillMasterId": 400309,
+        "IsTargetingFriendlyParty": true
+      }
+    ],
+    "IsReleased": false
+  },
+  {
+    "type": "MemoryMaster",
     "Id": 20112,
     "Rarity": "Ssr",
     "Name": "今年最後のお祭りです！",
@@ -5447,5 +5543,25 @@
       }
     ],
     "IsReleased": true
+  },
+  {
+    "type": "MemoryMaster",
+    "Id": 30049,
+    "Rarity": "Ur",
+    "Name": "この極悪人は、私が引き受けます！",
+    "Description": "なんだか視線がいやらしくないか？ と問うているんです。この極悪人！",
+    "AssetId": "30048",
+    "Highlights": null,
+    "IsReleased": false
+  },
+  {
+    "type": "MemoryMaster",
+    "Id": 30050,
+    "Rarity": "Ur",
+    "Name": "新年のご挨拶【2027】",
+    "Description": "ドロテア「あけましておめでとうございます。今年も素敵な一年にしましょうね」\\n七彩「まずはわたくし達と一緒に、初詣に参りましょう。きっと大吉が引けますわ！」",
+    "AssetId": "30057",
+    "Highlights": null,
+    "IsReleased": false
   }
 ]

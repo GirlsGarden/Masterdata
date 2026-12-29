@@ -46,6 +46,15 @@
   },
   {
     "type": "CharacterTeamMaster",
+    "Id": 302,
+    "Name": "ユニティエッジ",
+    "Description": "クラウディアをリーダーとしたチーム。全員が平民出身のパイロットで構成されている。",
+    "LogoAssetId": "11603",
+    "BackgroundAssetId": "30092",
+    "LoggedInActivateMasterId": null
+  },
+  {
+    "type": "CharacterTeamMaster",
     "Id": 401,
     "Name": "トレブルクインテット",
     "Description": "フルートをリーダーとしたチーム。全員がパイロット以外に別の肩書きを持つ。",

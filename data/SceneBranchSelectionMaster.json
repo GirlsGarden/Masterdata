@@ -3417,6 +3417,86 @@
   },
   {
     "type": "SceneBranchSelectionMaster",
+    "Id": 20240111,
+    "SceneBranchMasterId": 2024011,
+    "Answer": "皆に会えて嬉しい",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 20240112,
+    "SceneBranchMasterId": 2024011,
+    "Answer": "皆の案内が楽しみだ",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 20240211,
+    "SceneBranchMasterId": 2024021,
+    "Answer": "ケイトを応援する",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 20240212,
+    "SceneBranchMasterId": 2024021,
+    "Answer": "ケイトの給仕ぶりを見守る",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 20240411,
+    "SceneBranchMasterId": 2024041,
+    "Answer": "ケイトを励ます",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 20240412,
+    "SceneBranchMasterId": 2024041,
+    "Answer": "ケイトを見守る",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 20240611,
+    "SceneBranchMasterId": 2024061,
+    "Answer": "クラウディアの決意を見守る",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 20240612,
+    "SceneBranchMasterId": 2024061,
+    "Answer": "集まった人々を見渡す",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 20240811,
+    "SceneBranchMasterId": 2024081,
+    "Answer": "ふたりのこれからに期待する",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 20240812,
+    "SceneBranchMasterId": 2024081,
+    "Answer": "ふたりの友情を喜ぶ",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
     "Id": 40000211,
     "SceneBranchMasterId": 4000021,
     "Answer": "気にするな",
@@ -5113,6 +5193,38 @@
   },
   {
     "type": "SceneBranchSelectionMaster",
+    "Id": 40014511,
+    "SceneBranchMasterId": 4001451,
+    "Answer": "案内を頼む",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 40014512,
+    "SceneBranchMasterId": 4001451,
+    "Answer": "迷子になるなよ",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 40014611,
+    "SceneBranchMasterId": 4001461,
+    "Answer": "一緒に遊びたいと伝えよう",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 40014612,
+    "SceneBranchMasterId": 4001461,
+    "Answer": "クラウディアの言葉で誘おう",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
     "Id": 50000311,
     "SceneBranchMasterId": 5000031,
     "Answer": "ふふ、なんだかこうしてチームを組めて夢見たいですね。",
@@ -5988,6 +6100,38 @@
     "Id": 50006412,
     "SceneBranchMasterId": 5000641,
     "Answer": "そろそろ解放してくれ！",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 50006511,
+    "SceneBranchMasterId": 5000651,
+    "Answer": "（もう少し見守ろう）",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 50006512,
+    "SceneBranchMasterId": 5000651,
+    "Answer": "（声をかけるべきか……）",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 50006611,
+    "SceneBranchMasterId": 5000661,
+    "Answer": "衣装の出来を見ていた",
+    "IsSelectSuccess": null,
+    "SceneBranchSelectAffectionMasterId": null
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 50006612,
+    "SceneBranchMasterId": 5000661,
+    "Answer": "皆に見惚れた",
     "IsSelectSuccess": null,
     "SceneBranchSelectAffectionMasterId": null
   },
@@ -12902,6 +13046,134 @@
     "Answer": "……本当のところは？",
     "IsSelectSuccess": false,
     "SceneBranchSelectAffectionMasterId": 1433021
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61243011,
+    "SceneBranchMasterId": 6124301,
+    "Answer": "俺でいいのか？",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1213032
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61243012,
+    "SceneBranchMasterId": 6124301,
+    "Answer": "似合わないと思うぞ",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1213031
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61244011,
+    "SceneBranchMasterId": 6124401,
+    "Answer": "ああ、空いてるぞ",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1213032
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61244012,
+    "SceneBranchMasterId": 6124401,
+    "Answer": "いや、用事があるんだ",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1213031
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61245011,
+    "SceneBranchMasterId": 6124501,
+    "Answer": "確かに似ている",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1213032
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61245012,
+    "SceneBranchMasterId": 6124501,
+    "Answer": "分からない",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1213031
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61246011,
+    "SceneBranchMasterId": 6124601,
+    "Answer": "さすがドロテアだな",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1213032
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61246012,
+    "SceneBranchMasterId": 6124601,
+    "Answer": "たまには断ってもいいと思うぞ",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1213031
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61247011,
+    "SceneBranchMasterId": 6124701,
+    "Answer": "頼りにされてるな",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1653011
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61247012,
+    "SceneBranchMasterId": 6124701,
+    "Answer": "大変だな",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1653012
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61248011,
+    "SceneBranchMasterId": 6124801,
+    "Answer": "縁があるって？",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1653011
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61248012,
+    "SceneBranchMasterId": 6124801,
+    "Answer": "順調なのか？",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1653012
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61249011,
+    "SceneBranchMasterId": 6124901,
+    "Answer": "任せておけ",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1653011
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61249012,
+    "SceneBranchMasterId": 6124901,
+    "Answer": "やるしかない",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1653012
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61250011,
+    "SceneBranchMasterId": 6125001,
+    "Answer": "面白い試みだな",
+    "IsSelectSuccess": true,
+    "SceneBranchSelectAffectionMasterId": 1653011
+  },
+  {
+    "type": "SceneBranchSelectionMaster",
+    "Id": 61250012,
+    "SceneBranchMasterId": 6125001,
+    "Answer": "他にはどんな衣装があるんだ？",
+    "IsSelectSuccess": false,
+    "SceneBranchSelectAffectionMasterId": 1653012
   },
   {
     "type": "SceneBranchSelectionMaster",

@@ -5101,6 +5101,86 @@
   },
   {
     "type": "SceneMaster",
+    "Id": 20240101,
+    "EpisodeMasterId": 202401,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "賑わいへの招待",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 20240201,
+    "EpisodeMasterId": 202402,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "慌てる門には福来る？",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 20240301,
+    "EpisodeMasterId": 202403,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "悲鳴、怨嗟、残響",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 20240401,
+    "EpisodeMasterId": 202404,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "一難去って……",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 20240501,
+    "EpisodeMasterId": 202405,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "ノヴァセレスＳＯＳ",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 20240601,
+    "EpisodeMasterId": 202406,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "架け橋の誓い",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 20240701,
+    "EpisodeMasterId": 202407,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "獅子舞　ＦＩＮＡＬ　ＷＡＲＳ",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 20240801,
+    "EpisodeMasterId": 202408,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "いつかの未来へ胸を張るために",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
     "Id": 30010101,
     "EpisodeMasterId": 300101,
     "Types": "Adventure",
@@ -7411,6 +7491,46 @@
   },
   {
     "type": "SceneMaster",
+    "Id": 40014501,
+    "EpisodeMasterId": 400145,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "見知らぬ道ならあなたとふたりで",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 40014502,
+    "EpisodeMasterId": 400145,
+    "Types": "Adventure",
+    "Order": 2,
+    "IsAdult": true,
+    "Title": "見知らぬ道ならあなたとふたりで",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 40014601,
+    "EpisodeMasterId": 400146,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "ニューイヤー・ニュープレイ",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 40014602,
+    "EpisodeMasterId": 400146,
+    "Types": "Adventure",
+    "Order": 2,
+    "IsAdult": true,
+    "Title": "ニューイヤー・ニュープレイ",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
     "Id": 50000301,
     "EpisodeMasterId": 500003,
     "Types": "Adventure",
@@ -8627,6 +8747,46 @@
     "Order": 2,
     "IsAdult": true,
     "Title": "聖夜にきらめく汗粒",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 50006501,
+    "EpisodeMasterId": 500065,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "等身大の寄り添い",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 50006502,
+    "EpisodeMasterId": 500065,
+    "Types": "Adventure",
+    "Order": 2,
+    "IsAdult": true,
+    "Title": "等身大の寄り添い",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 50006601,
+    "EpisodeMasterId": 500066,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "この極悪人は、私が引き受けます！",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 50006602,
+    "EpisodeMasterId": 500066,
+    "Types": "Adventure",
+    "Order": 2,
+    "IsAdult": true,
+    "Title": "この極悪人は、私が引き受けます！",
     "AssetId": null
   },
   {
@@ -12947,6 +13107,86 @@
     "Order": 1,
     "IsAdult": false,
     "Title": "サボり中？　休憩中？",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61084001,
+    "EpisodeMasterId": 610432,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "アマツの宣伝",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61084002,
+    "EpisodeMasterId": 610433,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "着物フェア",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61084003,
+    "EpisodeMasterId": 610434,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "誰かに似ている",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61084004,
+    "EpisodeMasterId": 610435,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "訓練見学中",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61085001,
+    "EpisodeMasterId": 610436,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "アマツ文化を学ぼう",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61085002,
+    "EpisodeMasterId": 610437,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "アマツの着物フェア",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61085003,
+    "EpisodeMasterId": 610438,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "マスコット人形が欲しい",
+    "AssetId": null
+  },
+  {
+    "type": "SceneMaster",
+    "Id": 61085004,
+    "EpisodeMasterId": 610439,
+    "Types": "Adventure",
+    "Order": 1,
+    "IsAdult": false,
+    "Title": "着物でＭＧ訓練",
     "AssetId": null
   },
   {

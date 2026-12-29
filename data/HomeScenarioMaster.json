@@ -2680,5 +2680,32 @@
     "IsAnimation": false,
     "AssetId": "s300030",
     "AnimationNumber": null
+  },
+  {
+    "type": "HomeScenarioMaster",
+    "Id": 2091,
+    "Order": 1091,
+    "EpisodeMasterId": 500065,
+    "IsAnimation": true,
+    "AssetId": "s200036",
+    "AnimationNumber": null
+  },
+  {
+    "type": "HomeScenarioMaster",
+    "Id": 2092,
+    "Order": 1092,
+    "EpisodeMasterId": 500066,
+    "IsAnimation": true,
+    "AssetId": "s300031",
+    "AnimationNumber": null
+  },
+  {
+    "type": "HomeScenarioMaster",
+    "Id": 2093,
+    "Order": 1093,
+    "EpisodeMasterId": 500066,
+    "IsAnimation": false,
+    "AssetId": "s300031",
+    "AnimationNumber": null
   }
 ]

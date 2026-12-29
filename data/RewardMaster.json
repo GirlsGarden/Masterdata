@@ -3340,6 +3340,42 @@
   },
   {
     "type": "RewardMaster",
+    "Id": 100971,
+    "RewardPackageMasterId": 10097,
+    "Order": 0,
+    "ThingType": "Memory",
+    "ThingId": 20107,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 100972,
+    "RewardPackageMasterId": 10097,
+    "Order": 0,
+    "ThingType": "FreeGem",
+    "ThingId": 50,
+    "ThingQuantity": 50
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 100981,
+    "RewardPackageMasterId": 10098,
+    "Order": 0,
+    "ThingType": "Memory",
+    "ThingId": 20108,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 100982,
+    "RewardPackageMasterId": 10098,
+    "Order": 0,
+    "ThingType": "FreeGem",
+    "ThingId": 50,
+    "ThingQuantity": 50
+  },
+  {
+    "type": "RewardMaster",
     "Id": 200011,
     "RewardPackageMasterId": 20001,
     "Order": 0,
@@ -15859,6 +15895,150 @@
   },
   {
     "type": "RewardMaster",
+    "Id": 10109011,
+    "RewardPackageMasterId": 1010901,
+    "Order": 0,
+    "ThingType": "Trophy",
+    "ThingId": 11091,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 10109012,
+    "RewardPackageMasterId": 1010901,
+    "Order": 0,
+    "ThingType": "FreeGem",
+    "ThingId": 10,
+    "ThingQuantity": 10
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 10109021,
+    "RewardPackageMasterId": 1010902,
+    "Order": 0,
+    "ThingType": "Trophy",
+    "ThingId": 11092,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 10109022,
+    "RewardPackageMasterId": 1010902,
+    "Order": 0,
+    "ThingType": "FreeGem",
+    "ThingId": 10,
+    "ThingQuantity": 10
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 10109031,
+    "RewardPackageMasterId": 1010903,
+    "Order": 0,
+    "ThingType": "Trophy",
+    "ThingId": 11093,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 10109032,
+    "RewardPackageMasterId": 1010903,
+    "Order": 0,
+    "ThingType": "FreeGem",
+    "ThingId": 10,
+    "ThingQuantity": 10
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 10109041,
+    "RewardPackageMasterId": 1010904,
+    "Order": 0,
+    "ThingType": "Trophy",
+    "ThingId": 11094,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 10109042,
+    "RewardPackageMasterId": 1010904,
+    "Order": 0,
+    "ThingType": "FreeGem",
+    "ThingId": 10,
+    "ThingQuantity": 10
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 10110011,
+    "RewardPackageMasterId": 1011001,
+    "Order": 0,
+    "ThingType": "Trophy",
+    "ThingId": 11101,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 10110012,
+    "RewardPackageMasterId": 1011001,
+    "Order": 0,
+    "ThingType": "FreeGem",
+    "ThingId": 10,
+    "ThingQuantity": 10
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 10110021,
+    "RewardPackageMasterId": 1011002,
+    "Order": 0,
+    "ThingType": "Trophy",
+    "ThingId": 11102,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 10110022,
+    "RewardPackageMasterId": 1011002,
+    "Order": 0,
+    "ThingType": "FreeGem",
+    "ThingId": 10,
+    "ThingQuantity": 10
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 10110031,
+    "RewardPackageMasterId": 1011003,
+    "Order": 0,
+    "ThingType": "Trophy",
+    "ThingId": 11103,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 10110032,
+    "RewardPackageMasterId": 1011003,
+    "Order": 0,
+    "ThingType": "FreeGem",
+    "ThingId": 10,
+    "ThingQuantity": 10
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 10110041,
+    "RewardPackageMasterId": 1011004,
+    "Order": 0,
+    "ThingType": "Trophy",
+    "ThingId": 11104,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 10110042,
+    "RewardPackageMasterId": 1011004,
+    "Order": 0,
+    "ThingType": "FreeGem",
+    "ThingId": 10,
+    "ThingQuantity": 10
+  },
+  {
+    "type": "RewardMaster",
     "Id": 20100001,
     "RewardPackageMasterId": 2010000,
     "Order": 0,
@@ -21081,6 +21261,114 @@
     "type": "RewardMaster",
     "Id": 20600963,
     "RewardPackageMasterId": 2060096,
+    "Order": 0,
+    "ThingType": "Money",
+    "ThingId": 1000,
+    "ThingQuantity": 1000
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 20600971,
+    "RewardPackageMasterId": 2060097,
+    "Order": 0,
+    "ThingType": "Trophy",
+    "ThingId": 30751,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 20600972,
+    "RewardPackageMasterId": 2060097,
+    "Order": 0,
+    "ThingType": "Item",
+    "ThingId": 30001,
+    "ThingQuantity": 3000
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 20600973,
+    "RewardPackageMasterId": 2060097,
+    "Order": 0,
+    "ThingType": "Money",
+    "ThingId": 1000,
+    "ThingQuantity": 1000
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 20600981,
+    "RewardPackageMasterId": 2060098,
+    "Order": 0,
+    "ThingType": "Trophy",
+    "ThingId": 30752,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 20600982,
+    "RewardPackageMasterId": 2060098,
+    "Order": 0,
+    "ThingType": "Item",
+    "ThingId": 30001,
+    "ThingQuantity": 3000
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 20600983,
+    "RewardPackageMasterId": 2060098,
+    "Order": 0,
+    "ThingType": "Money",
+    "ThingId": 1000,
+    "ThingQuantity": 1000
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 20600991,
+    "RewardPackageMasterId": 2060099,
+    "Order": 0,
+    "ThingType": "Trophy",
+    "ThingId": 30761,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 20600992,
+    "RewardPackageMasterId": 2060099,
+    "Order": 0,
+    "ThingType": "Item",
+    "ThingId": 30001,
+    "ThingQuantity": 3000
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 20600993,
+    "RewardPackageMasterId": 2060099,
+    "Order": 0,
+    "ThingType": "Money",
+    "ThingId": 1000,
+    "ThingQuantity": 1000
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 20601001,
+    "RewardPackageMasterId": 2060100,
+    "Order": 0,
+    "ThingType": "Trophy",
+    "ThingId": 30762,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 20601002,
+    "RewardPackageMasterId": 2060100,
+    "Order": 0,
+    "ThingType": "Item",
+    "ThingId": 30001,
+    "ThingQuantity": 3000
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 20601003,
+    "RewardPackageMasterId": 2060100,
     "Order": 0,
     "ThingType": "Money",
     "ThingId": 1000,
@@ -30623,7 +30911,7 @@
     "RewardPackageMasterId": 3060032,
     "Order": 0,
     "ThingType": "MissionPoint",
-    "ThingId": 4,
+    "ThingId": 9,
     "ThingQuantity": 1
   },
   {
@@ -30641,7 +30929,7 @@
     "RewardPackageMasterId": 3060033,
     "Order": 0,
     "ThingType": "MissionPoint",
-    "ThingId": 4,
+    "ThingId": 9,
     "ThingQuantity": 1
   },
   {
@@ -30659,7 +30947,7 @@
     "RewardPackageMasterId": 3060034,
     "Order": 0,
     "ThingType": "MissionPoint",
-    "ThingId": 4,
+    "ThingId": 9,
     "ThingQuantity": 1
   },
   {
@@ -30677,7 +30965,7 @@
     "RewardPackageMasterId": 3060035,
     "Order": 0,
     "ThingType": "MissionPoint",
-    "ThingId": 4,
+    "ThingId": 9,
     "ThingQuantity": 1
   },
   {
@@ -30695,7 +30983,7 @@
     "RewardPackageMasterId": 3060036,
     "Order": 0,
     "ThingType": "MissionPoint",
-    "ThingId": 4,
+    "ThingId": 9,
     "ThingQuantity": 1
   },
   {
@@ -30713,7 +31001,7 @@
     "RewardPackageMasterId": 3060037,
     "Order": 0,
     "ThingType": "MissionPoint",
-    "ThingId": 4,
+    "ThingId": 9,
     "ThingQuantity": 1
   },
   {
@@ -30731,7 +31019,7 @@
     "RewardPackageMasterId": 3060038,
     "Order": 0,
     "ThingType": "MissionPoint",
-    "ThingId": 4,
+    "ThingId": 9,
     "ThingQuantity": 1
   },
   {
@@ -30749,7 +31037,7 @@
     "RewardPackageMasterId": 3060039,
     "Order": 0,
     "ThingType": "MissionPoint",
-    "ThingId": 4,
+    "ThingId": 9,
     "ThingQuantity": 1
   },
   {
@@ -30767,7 +31055,7 @@
     "RewardPackageMasterId": 3060040,
     "Order": 0,
     "ThingType": "MissionPoint",
-    "ThingId": 4,
+    "ThingId": 9,
     "ThingQuantity": 1
   },
   {
@@ -30785,7 +31073,7 @@
     "RewardPackageMasterId": 3060041,
     "Order": 0,
     "ThingType": "MissionPoint",
-    "ThingId": 4,
+    "ThingId": 9,
     "ThingQuantity": 1
   },
   {
@@ -30821,7 +31109,7 @@
     "RewardPackageMasterId": 3060043,
     "Order": 0,
     "ThingType": "MissionPoint",
-    "ThingId": 4,
+    "ThingId": 9,
     "ThingQuantity": 1
   },
   {
@@ -30857,7 +31145,7 @@
     "RewardPackageMasterId": 3060045,
     "Order": 0,
     "ThingType": "MissionPoint",
-    "ThingId": 4,
+    "ThingId": 9,
     "ThingQuantity": 1
   },
   {
@@ -30875,7 +31163,7 @@
     "RewardPackageMasterId": 3060046,
     "Order": 0,
     "ThingType": "MissionPoint",
-    "ThingId": 4,
+    "ThingId": 9,
     "ThingQuantity": 1
   },
   {
@@ -32146,6 +32434,51 @@
     "ThingType": "Item",
     "ThingId": 60005,
     "ThingQuantity": 100
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 30601201,
+    "RewardPackageMasterId": 3060120,
+    "Order": 0,
+    "ThingType": "Memory",
+    "ThingId": 30050,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 30601211,
+    "RewardPackageMasterId": 3060121,
+    "Order": 0,
+    "ThingType": "Trophy",
+    "ThingId": 30801,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 30601212,
+    "RewardPackageMasterId": 3060121,
+    "Order": 0,
+    "ThingType": "MissionPoint",
+    "ThingId": 9,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 30601221,
+    "RewardPackageMasterId": 3060122,
+    "Order": 0,
+    "ThingType": "SdCharacter",
+    "ThingId": 11,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 30601222,
+    "RewardPackageMasterId": 3060122,
+    "Order": 0,
+    "ThingType": "MissionPoint",
+    "ThingId": 9,
+    "ThingQuantity": 1
   },
   {
     "type": "RewardMaster",
@@ -35106,6 +35439,78 @@
     "Order": 0,
     "ThingType": "Item",
     "ThingId": 110040,
+    "ThingQuantity": 160
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 30702791,
+    "RewardPackageMasterId": 3070279,
+    "Order": 0,
+    "ThingType": "Item",
+    "ThingId": 110041,
+    "ThingQuantity": 100
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 30702801,
+    "RewardPackageMasterId": 3070280,
+    "Order": 0,
+    "ThingType": "Item",
+    "ThingId": 110041,
+    "ThingQuantity": 120
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 30702811,
+    "RewardPackageMasterId": 3070281,
+    "Order": 0,
+    "ThingType": "Item",
+    "ThingId": 110041,
+    "ThingQuantity": 150
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 30702821,
+    "RewardPackageMasterId": 3070282,
+    "Order": 0,
+    "ThingType": "Item",
+    "ThingId": 110041,
+    "ThingQuantity": 200
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 30702831,
+    "RewardPackageMasterId": 3070283,
+    "Order": 0,
+    "ThingType": "Item",
+    "ThingId": 110041,
+    "ThingQuantity": 300
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 30702841,
+    "RewardPackageMasterId": 3070284,
+    "Order": 0,
+    "ThingType": "Item",
+    "ThingId": 110041,
+    "ThingQuantity": 500
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 30702851,
+    "RewardPackageMasterId": 3070285,
+    "Order": 0,
+    "ThingType": "Item",
+    "ThingId": 110041,
+    "ThingQuantity": 800
+  },
+  {
+    "type": "RewardMaster",
+    "Id": 30702861,
+    "RewardPackageMasterId": 3070286,
+    "Order": 0,
+    "ThingType": "Item",
+    "ThingId": 110041,
     "ThingQuantity": 160
   }
 ]

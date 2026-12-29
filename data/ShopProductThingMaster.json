@@ -2491,6 +2491,266 @@
   },
   {
     "type": "ShopProductThingMaster",
+    "Id": 1001,
+    "ShopProductPackageMasterId": 100,
+    "Order": 1,
+    "IsBonus": false,
+    "ThingType": "PaidGem",
+    "ThingId": 3000,
+    "ThingQuantity": 3000
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1002,
+    "ShopProductPackageMasterId": 100,
+    "Order": 2,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 50005,
+    "ThingQuantity": 110
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1003,
+    "ShopProductPackageMasterId": 100,
+    "Order": 3,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 50006,
+    "ThingQuantity": 70
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1004,
+    "ShopProductPackageMasterId": 100,
+    "Order": 4,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 50003,
+    "ThingQuantity": 50
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1005,
+    "ShopProductPackageMasterId": 100,
+    "Order": 5,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 50004,
+    "ThingQuantity": 30
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1011,
+    "ShopProductPackageMasterId": 101,
+    "Order": 1,
+    "IsBonus": false,
+    "ThingType": "Memory",
+    "ThingId": 30049,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1021,
+    "ShopProductPackageMasterId": 102,
+    "Order": 1,
+    "IsBonus": false,
+    "ThingType": "PaidGem",
+    "ThingId": 8000,
+    "ThingQuantity": 8000
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1022,
+    "ShopProductPackageMasterId": 102,
+    "Order": 2,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 90002,
+    "ThingQuantity": 15
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1023,
+    "ShopProductPackageMasterId": 102,
+    "Order": 3,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 90001,
+    "ThingQuantity": 10
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1024,
+    "ShopProductPackageMasterId": 102,
+    "Order": 4,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 100004,
+    "ThingQuantity": 16
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1025,
+    "ShopProductPackageMasterId": 102,
+    "Order": 5,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 100005,
+    "ThingQuantity": 8
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1026,
+    "ShopProductPackageMasterId": 102,
+    "Order": 6,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 100006,
+    "ThingQuantity": 20
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1027,
+    "ShopProductPackageMasterId": 102,
+    "Order": 7,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 60001,
+    "ThingQuantity": 20000
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1028,
+    "ShopProductPackageMasterId": 102,
+    "Order": 8,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 60002,
+    "ThingQuantity": 4000
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1031,
+    "ShopProductPackageMasterId": 103,
+    "Order": 1,
+    "IsBonus": false,
+    "ThingType": "PaidGem",
+    "ThingId": 12000,
+    "ThingQuantity": 12000
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1032,
+    "ShopProductPackageMasterId": 103,
+    "Order": 2,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 90002,
+    "ThingQuantity": 25
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1033,
+    "ShopProductPackageMasterId": 103,
+    "Order": 3,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 100004,
+    "ThingQuantity": 24
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1034,
+    "ShopProductPackageMasterId": 103,
+    "Order": 4,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 100005,
+    "ThingQuantity": 16
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1035,
+    "ShopProductPackageMasterId": 103,
+    "Order": 5,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 100006,
+    "ThingQuantity": 30
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1036,
+    "ShopProductPackageMasterId": 103,
+    "Order": 6,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 100016,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1041,
+    "ShopProductPackageMasterId": 104,
+    "Order": 1,
+    "IsBonus": false,
+    "ThingType": "PaidGem",
+    "ThingId": 15000,
+    "ThingQuantity": 15000
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1042,
+    "ShopProductPackageMasterId": 104,
+    "Order": 2,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 90002,
+    "ThingQuantity": 25
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1043,
+    "ShopProductPackageMasterId": 104,
+    "Order": 3,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 100004,
+    "ThingQuantity": 24
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1044,
+    "ShopProductPackageMasterId": 104,
+    "Order": 4,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 100005,
+    "ThingQuantity": 16
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1045,
+    "ShopProductPackageMasterId": 104,
+    "Order": 5,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 100006,
+    "ThingQuantity": 30
+  },
+  {
+    "type": "ShopProductThingMaster",
+    "Id": 1046,
+    "ShopProductPackageMasterId": 104,
+    "Order": 6,
+    "IsBonus": true,
+    "ThingType": "Item",
+    "ThingId": 90011,
+    "ThingQuantity": 1
+  },
+  {
+    "type": "ShopProductThingMaster",
     "Id": 6110,
     "ShopProductPackageMasterId": 61,
     "Order": 10,

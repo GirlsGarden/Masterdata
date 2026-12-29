@@ -4928,5 +4928,85 @@
     "CharacterMasterId": 141302,
     "AffectionLevel": 8,
     "LocationNodeMasterId": null
+  },
+  {
+    "type": "SnsTimelineMaster",
+    "Id": 400430,
+    "Type": "Character",
+    "Order": 430,
+    "EventMasterId": null,
+    "CharacterMasterId": 121303,
+    "AffectionLevel": 2,
+    "LocationNodeMasterId": null
+  },
+  {
+    "type": "SnsTimelineMaster",
+    "Id": 400431,
+    "Type": "Character",
+    "Order": 431,
+    "EventMasterId": null,
+    "CharacterMasterId": 121303,
+    "AffectionLevel": 4,
+    "LocationNodeMasterId": null
+  },
+  {
+    "type": "SnsTimelineMaster",
+    "Id": 400432,
+    "Type": "Character",
+    "Order": 432,
+    "EventMasterId": null,
+    "CharacterMasterId": 121303,
+    "AffectionLevel": 6,
+    "LocationNodeMasterId": null
+  },
+  {
+    "type": "SnsTimelineMaster",
+    "Id": 400433,
+    "Type": "Character",
+    "Order": 433,
+    "EventMasterId": null,
+    "CharacterMasterId": 121303,
+    "AffectionLevel": 8,
+    "LocationNodeMasterId": null
+  },
+  {
+    "type": "SnsTimelineMaster",
+    "Id": 400434,
+    "Type": "Character",
+    "Order": 434,
+    "EventMasterId": null,
+    "CharacterMasterId": 165301,
+    "AffectionLevel": 2,
+    "LocationNodeMasterId": null
+  },
+  {
+    "type": "SnsTimelineMaster",
+    "Id": 400435,
+    "Type": "Character",
+    "Order": 435,
+    "EventMasterId": null,
+    "CharacterMasterId": 165301,
+    "AffectionLevel": 4,
+    "LocationNodeMasterId": null
+  },
+  {
+    "type": "SnsTimelineMaster",
+    "Id": 400436,
+    "Type": "Character",
+    "Order": 436,
+    "EventMasterId": null,
+    "CharacterMasterId": 165301,
+    "AffectionLevel": 6,
+    "LocationNodeMasterId": null
+  },
+  {
+    "type": "SnsTimelineMaster",
+    "Id": 400437,
+    "Type": "Character",
+    "Order": 437,
+    "EventMasterId": null,
+    "CharacterMasterId": 165301,
+    "AffectionLevel": 8,
+    "LocationNodeMasterId": null
   }
 ]

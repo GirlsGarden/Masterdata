@@ -98,5 +98,15 @@
     "IsDefault": false,
     "JumpType": "Exchange",
     "JumpTargetId": 1025
+  },
+  {
+    "type": "SdCharacterMaster",
+    "Id": 11,
+    "Order": 11,
+    "Name": "孫玲玲【滝行】",
+    "AssetId": "m166001c",
+    "IsDefault": false,
+    "JumpType": null,
+    "JumpTargetId": null
   }
 ]

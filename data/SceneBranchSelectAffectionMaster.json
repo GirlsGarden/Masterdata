@@ -673,6 +673,18 @@
   },
   {
     "type": "SceneBranchSelectAffectionMaster",
+    "Id": 1213031,
+    "CharacterMasterId": 121303,
+    "AffectionLevelPoint": 5
+  },
+  {
+    "type": "SceneBranchSelectAffectionMaster",
+    "Id": 1213032,
+    "CharacterMasterId": 121303,
+    "AffectionLevelPoint": 10
+  },
+  {
+    "type": "SceneBranchSelectAffectionMaster",
     "Id": 1222011,
     "CharacterMasterId": 122201,
     "AffectionLevelPoint": 10
@@ -1269,6 +1281,18 @@
     "type": "SceneBranchSelectAffectionMaster",
     "Id": 1633012,
     "CharacterMasterId": 163301,
+    "AffectionLevelPoint": 5
+  },
+  {
+    "type": "SceneBranchSelectAffectionMaster",
+    "Id": 1653011,
+    "CharacterMasterId": 165301,
+    "AffectionLevelPoint": 10
+  },
+  {
+    "type": "SceneBranchSelectAffectionMaster",
+    "Id": 1653012,
+    "CharacterMasterId": 165301,
     "AffectionLevelPoint": 5
   },
   {

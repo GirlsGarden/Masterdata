@@ -1015,6 +1015,32 @@
   },
   {
     "type": "HomeSoundtrackMaster",
+    "Id": 79,
+    "Name": "FESTIVE NEW YEAR",
+    "Order": 79,
+    "LengthSeconds": 137,
+    "IsRequiredUnlock": true,
+    "AssetId": "10047",
+    "StartLoopPointSampleCounts": 294022,
+    "EndLoopPointSampleCounts": 6017180,
+    "IsDefault": false,
+    "Vocal": null
+  },
+  {
+    "type": "HomeSoundtrackMaster",
+    "Id": 80,
+    "Name": "Raging Lion Dance",
+    "Order": 88,
+    "LengthSeconds": 123,
+    "IsRequiredUnlock": true,
+    "AssetId": "20024",
+    "StartLoopPointSampleCounts": 0,
+    "EndLoopPointSampleCounts": 5393418,
+    "IsDefault": false,
+    "Vocal": null
+  },
+  {
+    "type": "HomeSoundtrackMaster",
     "Id": 9001,
     "Name": "コラボ_大混乱",
     "Order": 9001,
