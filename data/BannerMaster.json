@@ -125,13 +125,13 @@
   },
   {
     "type": "BannerMaster",
-    "Id": 2076,
-    "Order": 72,
-    "ImageStaticPath": "20061",
-    "StartDate": "2026-12-15T12:30:00+09:00",
-    "EndDate": "2026-12-30T04:59:59+09:00",
+    "Id": 2077,
+    "Order": 71,
+    "ImageStaticPath": "20062",
+    "StartDate": "2026-12-22T12:30:00+09:00",
+    "EndDate": "2027-01-05T04:59:59+09:00",
     "JumpType": "Gacha",
-    "JumpTargetId": 20061,
+    "JumpTargetId": 20062,
     "VisibleRatingFlags": [
       "ShowNormal",
       "ShowAdult"
@@ -156,13 +156,13 @@
   },
   {
     "type": "BannerMaster",
-    "Id": 2077,
-    "Order": 71,
-    "ImageStaticPath": "20062",
-    "StartDate": "2026-12-22T12:30:00+09:00",
-    "EndDate": "2027-01-05T04:59:59+09:00",
+    "Id": 2080,
+    "Order": 30,
+    "ImageStaticPath": "90007",
+    "StartDate": "2026-12-30T12:00:00+09:00",
+    "EndDate": "2027-01-09T04:59:59+09:00",
     "JumpType": "Gacha",
-    "JumpTargetId": 20062,
+    "JumpTargetId": 90007,
     "VisibleRatingFlags": [
       "ShowNormal",
       "ShowAdult"
