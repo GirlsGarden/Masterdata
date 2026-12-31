@@ -673,6 +673,18 @@
   },
   {
     "type": "TalkMaster",
+    "Id": 1213031,
+    "CallCharacterMasterId": 121303,
+    "Order": 121003,
+    "Title": "次こそは必ず",
+    "IsVideoTalk": false,
+    "CharacterMasterId": 121303,
+    "AffectionLevel": null,
+    "LocationNodeMasterId": null,
+    "EpisodeMasterId": 400145
+  },
+  {
+    "type": "TalkMaster",
     "Id": 1222011,
     "CallCharacterMasterId": 122201,
     "Order": 122001,

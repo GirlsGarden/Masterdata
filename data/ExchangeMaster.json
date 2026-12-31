@@ -155,6 +155,20 @@
   },
   {
     "type": "ExchangeMaster",
+    "Id": 1043,
+    "Name": "新イベント",
+    "Type": "Event",
+    "EventGroupMasterId": 56,
+    "Order": 1,
+    "StartDate": "2027-01-01T00:00:00+09:00",
+    "EndDate": "2027-01-19T04:59:59+09:00",
+    "CanManualReset": false,
+    "ManualResetGem": null,
+    "AssetId": null,
+    "ResetTiming": "None"
+  },
+  {
+    "type": "ExchangeMaster",
     "Id": 5001,
     "Name": "どこか欠けた星たちと",
     "Type": "Episode",

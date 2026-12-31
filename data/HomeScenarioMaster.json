@@ -1864,6 +1864,24 @@
   },
   {
     "type": "HomeScenarioMaster",
+    "Id": 220,
+    "Order": 208,
+    "EpisodeMasterId": 400145,
+    "IsAnimation": true,
+    "AssetId": "c121303",
+    "AnimationNumber": null
+  },
+  {
+    "type": "HomeScenarioMaster",
+    "Id": 221,
+    "Order": 209,
+    "EpisodeMasterId": 400145,
+    "IsAnimation": false,
+    "AssetId": "c121303",
+    "AnimationNumber": null
+  },
+  {
+    "type": "HomeScenarioMaster",
     "Id": 2000,
     "Order": 1000,
     "EpisodeMasterId": 500003,

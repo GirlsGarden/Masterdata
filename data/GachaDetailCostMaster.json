@@ -3805,6 +3805,66 @@
   },
   {
     "type": "GachaDetailCostMaster",
+    "Id": 2006311,
+    "GachaDetailMasterId": 200631,
+    "Cost": 1,
+    "GemType": "Paid",
+    "Gem": 150,
+    "ItemPriority": null,
+    "ItemMasterId": null,
+    "ItemQuantity": null,
+    "PlatformProductMasterId": null
+  },
+  {
+    "type": "GachaDetailCostMaster",
+    "Id": 2006321,
+    "GachaDetailMasterId": 200632,
+    "Cost": 1,
+    "GemType": "All",
+    "Gem": 300,
+    "ItemPriority": null,
+    "ItemMasterId": null,
+    "ItemQuantity": null,
+    "PlatformProductMasterId": null
+  },
+  {
+    "type": "GachaDetailCostMaster",
+    "Id": 2006322,
+    "GachaDetailMasterId": 200632,
+    "Cost": 1,
+    "GemType": "Unknown",
+    "Gem": null,
+    "ItemPriority": 1,
+    "ItemMasterId": 90002,
+    "ItemQuantity": 1,
+    "PlatformProductMasterId": null
+  },
+  {
+    "type": "GachaDetailCostMaster",
+    "Id": 2006331,
+    "GachaDetailMasterId": 200633,
+    "Cost": 1,
+    "GemType": "All",
+    "Gem": 300,
+    "ItemPriority": null,
+    "ItemMasterId": null,
+    "ItemQuantity": null,
+    "PlatformProductMasterId": null
+  },
+  {
+    "type": "GachaDetailCostMaster",
+    "Id": 2006332,
+    "GachaDetailMasterId": 200633,
+    "Cost": 1,
+    "GemType": "Unknown",
+    "Gem": null,
+    "ItemPriority": 1,
+    "ItemMasterId": 90002,
+    "ItemQuantity": 1,
+    "PlatformProductMasterId": null
+  },
+  {
+    "type": "GachaDetailCostMaster",
     "Id": 3000111,
     "GachaDetailMasterId": 300011,
     "Cost": 1,
@@ -5269,6 +5329,18 @@
   },
   {
     "type": "GachaDetailCostMaster",
+    "Id": 4006311,
+    "GachaDetailMasterId": 400631,
+    "Cost": 1,
+    "GemType": "Unknown",
+    "Gem": null,
+    "ItemPriority": null,
+    "ItemMasterId": null,
+    "ItemQuantity": null,
+    "PlatformProductMasterId": 671
+  },
+  {
+    "type": "GachaDetailCostMaster",
     "Id": 6000111,
     "GachaDetailMasterId": 600011,
     "Cost": 1,
@@ -5950,5 +6022,17 @@
     "ItemMasterId": null,
     "ItemQuantity": null,
     "PlatformProductMasterId": 289
+  },
+  {
+    "type": "GachaDetailCostMaster",
+    "Id": 9000811,
+    "GachaDetailMasterId": 900081,
+    "Cost": 1,
+    "GemType": "Unknown",
+    "Gem": null,
+    "ItemPriority": null,
+    "ItemMasterId": 90011,
+    "ItemQuantity": 1,
+    "PlatformProductMasterId": null
   }
 ]

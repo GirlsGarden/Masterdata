@@ -1171,6 +1171,19 @@
   },
   {
     "type": "ChapterMaster",
+    "Id": 200047,
+    "Title": "FIRST",
+    "SubTitle": "イベントストーリー",
+    "Order": 1,
+    "EventMasterId": 1046,
+    "AssetId": "2046",
+    "Overview": "",
+    "ChapterGroupMasterId": null,
+    "Interlude": "",
+    "LoggedInActivateMasterId": null
+  },
+  {
+    "type": "ChapterMaster",
     "Id": 300001,
     "Title": "1-EP",
     "SubTitle": "",

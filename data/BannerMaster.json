@@ -125,6 +125,37 @@
   },
   {
     "type": "BannerMaster",
+    "Id": 1056,
+    "Order": 1,
+    "ImageStaticPath": "2046",
+    "StartDate": "2027-01-01T00:00:00+09:00",
+    "EndDate": "2027-01-05T12:30:00+09:00",
+    "JumpType": "EventTop",
+    "JumpTargetId": 56,
+    "VisibleRatingFlags": [
+      "ShowNormal",
+      "ShowAdult"
+    ],
+    "VisibleDeviceFlags": [
+      "Web",
+      "SpAndroid",
+      "Client",
+      "AppStore",
+      "GooglePlay",
+      "SpIOS",
+      "JohrenWeb",
+      "JohrenSpAndroid",
+      "ErolabsWeb",
+      "ErolabsSpAndroid",
+      "ErolabsClient",
+      "SteamworksClient",
+      "NutakuWeb",
+      "NutakuSpAndroid",
+      "NutakuClient"
+    ]
+  },
+  {
+    "type": "BannerMaster",
     "Id": 2077,
     "Order": 71,
     "ImageStaticPath": "20062",
@@ -156,6 +187,37 @@
   },
   {
     "type": "BannerMaster",
+    "Id": 2078,
+    "Order": 70,
+    "ImageStaticPath": "20063",
+    "StartDate": "2027-01-01T00:00:00+09:00",
+    "EndDate": "2027-01-12T04:59:59+09:00",
+    "JumpType": "Gacha",
+    "JumpTargetId": 20063,
+    "VisibleRatingFlags": [
+      "ShowNormal",
+      "ShowAdult"
+    ],
+    "VisibleDeviceFlags": [
+      "Web",
+      "SpAndroid",
+      "Client",
+      "AppStore",
+      "GooglePlay",
+      "SpIOS",
+      "JohrenWeb",
+      "JohrenSpAndroid",
+      "ErolabsWeb",
+      "ErolabsSpAndroid",
+      "ErolabsClient",
+      "SteamworksClient",
+      "NutakuWeb",
+      "NutakuSpAndroid",
+      "NutakuClient"
+    ]
+  },
+  {
+    "type": "BannerMaster",
     "Id": 2080,
     "Order": 30,
     "ImageStaticPath": "90007",
@@ -163,6 +225,37 @@
     "EndDate": "2027-01-09T04:59:59+09:00",
     "JumpType": "Gacha",
     "JumpTargetId": 90007,
+    "VisibleRatingFlags": [
+      "ShowNormal",
+      "ShowAdult"
+    ],
+    "VisibleDeviceFlags": [
+      "Web",
+      "SpAndroid",
+      "Client",
+      "AppStore",
+      "GooglePlay",
+      "SpIOS",
+      "JohrenWeb",
+      "JohrenSpAndroid",
+      "ErolabsWeb",
+      "ErolabsSpAndroid",
+      "ErolabsClient",
+      "SteamworksClient",
+      "NutakuWeb",
+      "NutakuSpAndroid",
+      "NutakuClient"
+    ]
+  },
+  {
+    "type": "BannerMaster",
+    "Id": 2081,
+    "Order": 68,
+    "ImageStaticPath": "90008",
+    "StartDate": "2027-01-01T00:00:00+09:00",
+    "EndDate": "2027-01-19T04:59:59+09:00",
+    "JumpType": "Gacha",
+    "JumpTargetId": 90008,
     "VisibleRatingFlags": [
       "ShowNormal",
       "ShowAdult"

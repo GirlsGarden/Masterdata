@@ -2269,6 +2269,42 @@
   },
   {
     "type": "GachaPickup",
+    "Id": 20063,
+    "GachaMasterId": 20063,
+    "Things": [
+      {
+        "type": "GachaPickupThing",
+        "CharacterMasterId": 121303,
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "type": "GachaPickup",
+    "Id": 20063,
+    "GachaMasterId": 20063,
+    "Things": [
+      {
+        "type": "GachaPickupThing",
+        "CharacterMasterId": 121303,
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "type": "GachaPickup",
+    "Id": 20063,
+    "GachaMasterId": 20063,
+    "Things": [
+      {
+        "type": "GachaPickupThing",
+        "CharacterMasterId": 121303,
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "type": "GachaPickup",
     "Id": 30001,
     "GachaMasterId": 30001,
     "Things": [
@@ -3445,6 +3481,18 @@
   },
   {
     "type": "GachaPickup",
+    "Id": 40063,
+    "GachaMasterId": 40063,
+    "Things": [
+      {
+        "type": "GachaPickupThing",
+        "CharacterMasterId": 121303,
+        "Quantity": 1
+      }
+    ]
+  },
+  {
+    "type": "GachaPickup",
     "Id": 60001,
     "GachaMasterId": 60001,
     "Things": null
@@ -4405,6 +4453,12 @@
     "type": "GachaPickup",
     "Id": 90007,
     "GachaMasterId": 90007,
+    "Things": null
+  },
+  {
+    "type": "GachaPickup",
+    "Id": 90008,
+    "GachaMasterId": 90008,
     "Things": null
   }
 ]

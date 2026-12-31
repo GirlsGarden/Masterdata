@@ -393,6 +393,13 @@
   },
   {
     "type": "CharacterEpisodeUnlockConditionMaster",
+    "Id": 121303,
+    "CharacterMasterId": 121303,
+    "EpisodeMasterId": 400145,
+    "AffectionLevel": 10
+  },
+  {
+    "type": "CharacterEpisodeUnlockConditionMaster",
     "Id": 122201,
     "CharacterMasterId": 122201,
     "EpisodeMasterId": 400028,
